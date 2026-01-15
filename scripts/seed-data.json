@@ -1,0 +1,3300 @@
+{
+  "users": [
+    {
+      "id": "e0c69136-43a3-4e55-8e8b-49eaf91be329",
+      "email": "eqt.mgmt@gmail.com",
+      "name": "EQ-T Admin",
+      "role": "admin",
+      "password": "eqtadm2025"
+    },
+    {
+      "id": "23b31cee-e65e-4f42-806c-8c6b4de6648c",
+      "email": "t.anbarasu@gmail.com",
+      "name": "Anbarasu",
+      "role": "user",
+      "password": "eqtuser2025"
+    }
+  ],
+  "skills": [
+    {
+      "id": "ea8c148a-46a6-49b8-bfd3-6a4359e05e32",
+      "name": "Emotional Regulation",
+      "description": "Managing and responding to emotional experiences in healthy ways",
+      "category": "Personal",
+      "icon": "heart",
+      "color": "#EC4899",
+      "isActive": true,
+      "order": 2
+    },
+    {
+      "id": "b8ba6cea-dc72-492e-835c-a8c0d9cf38dd",
+      "name": "Motivation",
+      "description": "Inner drive to pursue goals with energy and persistence",
+      "category": "Personal",
+      "icon": "zap",
+      "color": "#8B5CF6",
+      "isActive": true,
+      "order": 5
+    },
+    {
+      "id": "c70a62b3-b1d0-4590-b625-685a8436f24f",
+      "name": "Creativity",
+      "description": "Thinking outside the box and finding innovative solutions",
+      "category": "Cognitive",
+      "icon": "lightbulb",
+      "color": "#06B6D4",
+      "isActive": true,
+      "order": 6
+    },
+    {
+      "id": "22eb6285-551d-4da4-8842-61ce1795ca56",
+      "name": "Empathy",
+      "description": "Understanding and sharing the feelings of others",
+      "category": "Social Awareness",
+      "icon": "users",
+      "color": "#10B981",
+      "isActive": true,
+      "order": 3
+    },
+    {
+      "id": "c7e92561-4ea2-4321-afa9-e194a018cd80",
+      "name": "Sleep",
+      "description": "Improving sleep quality through mindful wind-down routines, tomorrow planning, and healthy light exposure",
+      "category": "Personal",
+      "icon": "moon",
+      "color": "#6366f1",
+      "isActive": true,
+      "order": 10
+    },
+    {
+      "id": "6711e620-d5fe-477d-855f-dc6dddcf4a68",
+      "name": "Exercise",
+      "description": "Integrate movement into your daily routine to boost mood, focus, and emotional resilience",
+      "category": "Personal",
+      "icon": "dumbbell",
+      "color": "#10b981",
+      "isActive": true,
+      "order": 11
+    },
+    {
+      "id": "2acea74e-ffe2-49e6-b4dc-7118d21e13a0",
+      "name": "Trust",
+      "description": "Build and maintain trust through micro-promises, transparency, and repair sequences",
+      "category": "Social",
+      "icon": "Shield",
+      "color": "#3B82F6",
+      "isActive": true,
+      "order": 10
+    },
+    {
+      "id": "22ae384b-c635-4fcb-957f-ec778f4207cd",
+      "name": "Self-Awareness",
+      "description": "Develop deeper understanding of your emotions, triggers, and patterns",
+      "category": "Personal",
+      "icon": "Eye",
+      "color": "#8B5CF6",
+      "isActive": true,
+      "order": 11
+    },
+    {
+      "id": "fd3fbc3e-3b99-41ff-9a81-0f40535fb722",
+      "name": "Self-Management",
+      "description": "Regulate emotions and responses through proven techniques",
+      "category": "Personal",
+      "icon": "Sliders",
+      "color": "#10B981",
+      "isActive": true,
+      "order": 12
+    },
+    {
+      "id": "12685d24-2d9c-45ce-a3f7-65deea17a04b",
+      "name": "Motivation",
+      "description": "Sustain drive and momentum through purpose and small wins",
+      "category": "Personal",
+      "icon": "Flame",
+      "color": "#F59E0B",
+      "isActive": true,
+      "order": 13
+    },
+    {
+      "id": "8bc480da-e216-4806-90f8-be1b2c8231b9",
+      "name": "Achievement Drive",
+      "description": "Sustain high standards, learn from setbacks, and continuously raise the bar",
+      "category": "Personal",
+      "icon": "Target",
+      "color": "#EF4444",
+      "isActive": true,
+      "order": 14
+    },
+    {
+      "id": "72de4e33-c3ea-4e37-8fae-e8db12d7c34f",
+      "name": "Social-Awareness",
+      "description": "Read the room, notice non-verbal cues, and understand group dynamics",
+      "category": "Social Awareness",
+      "icon": "Users",
+      "color": "#06B6D4",
+      "isActive": true,
+      "order": 15
+    },
+    {
+      "id": "05c4088c-fedf-429e-a6c1-ba83924d7f02",
+      "name": "High-Impact Communication",
+      "description": "Deliver clear, outcome-focused messages that drive action",
+      "category": "Social",
+      "icon": "MessageSquare",
+      "color": "#8B5CF6",
+      "isActive": true,
+      "order": 16
+    },
+    {
+      "id": "beb6aab5-3d7e-4bfc-8c87-1d3ec4740610",
+      "name": "Conflict and Collaboration",
+      "description": "Navigate tension productively and build toward shared goals",
+      "category": "Social",
+      "icon": "Handshake",
+      "color": "#F59E0B",
+      "isActive": true,
+      "order": 17
+    },
+    {
+      "id": "a986d56c-aadb-4b39-ad56-add669a6f83b",
+      "name": "Relationship Management",
+      "description": "Build trust, nurture connections, and repair relationships when needed",
+      "category": "Social",
+      "icon": "Heart",
+      "color": "#EC4899",
+      "isActive": true,
+      "order": 18
+    }
+  ],
+  "practices": [
+    {
+      "id": "3cced107-5d52-4bc8-bf83-28786f02dbbd",
+      "name": "Box Breathing",
+      "description": "Use breathing to calm your nervous system",
+      "instructions": "Breathe in for 4 counts. Hold for 4 counts. Breathe out for 4 counts. Hold for 4 counts. Repeat 4 times.",
+      "estimatedMinutes": 3,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 1
+    },
+    {
+      "id": "da4cfec6-416e-42eb-b7e4-081a1a618908",
+      "name": "Pause and Respond",
+      "description": "Practice the pause between stimulus and response",
+      "instructions": "When you feel a strong emotion arising, pause. Count to 10. Ask: What response serves me best? Then choose your action consciously.",
+      "estimatedMinutes": 5,
+      "difficulty": "intermediate",
+      "xpReward": 20,
+      "isActive": true,
+      "order": 2
+    },
+    {
+      "id": "011ca5e6-8847-4222-93ba-035c3392cfb2",
+      "name": "Reframe the Situation",
+      "description": "Practice cognitive reframing for difficult situations",
+      "instructions": "Think of a challenging situation. Write the negative interpretation. Now write 2 alternative, more balanced perspectives. Choose one to focus on.",
+      "estimatedMinutes": 8,
+      "difficulty": "advanced",
+      "xpReward": 30,
+      "isActive": true,
+      "order": 3
+    },
+    {
+      "id": "1b9bf8b7-be42-485a-95d8-d5895e7efa1a",
+      "name": "Mini Goal Setting",
+      "description": "Set and commit to one small, achievable goal for today",
+      "instructions": "Choose one small task you have been avoiding. Set a specific time to do it. Visualize completing it. Then do it and celebrate!",
+      "estimatedMinutes": 3,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 1
+    },
+    {
+      "id": "217400ad-0266-4d01-bd3d-5eaf7bc266d7",
+      "name": "Purpose Reconnection",
+      "description": "Reconnect with your deeper purpose and why",
+      "instructions": "Ask yourself: Why does this matter to me? How does it connect to my larger goals? Write 3 sentences about your deeper purpose.",
+      "estimatedMinutes": 5,
+      "difficulty": "intermediate",
+      "xpReward": 20,
+      "isActive": true,
+      "order": 2
+    },
+    {
+      "id": "11ee755b-c37c-43fe-b19c-dc57501fcc4e",
+      "name": "Energy Audit",
+      "description": "Identify what gives and drains your energy",
+      "instructions": "List 3 activities that energize you. List 3 that drain you. Plan to do more of the first and set boundaries around the second.",
+      "estimatedMinutes": 8,
+      "difficulty": "intermediate",
+      "xpReward": 25,
+      "isActive": true,
+      "order": 3
+    },
+    {
+      "id": "7aa1e4a9-4ac2-470b-9aff-7b1156b57a7e",
+      "name": "Wind-Down Ritual",
+      "description": "A calming 15-minute sequence to prepare your mind and body for restful sleep",
+      "instructions": "Start your personalized wind-down sequence:\n1. Dim the lights in your space\n2. Put away all screens and devices\n3. Do 5 minutes of gentle stretching or light yoga\n4. Practice 5 minutes of deep breathing (4 counts in, 7 counts hold, 8 counts out)\n5. Spend 5 minutes on a calming activity (reading, journaling, or quiet reflection)\n\nTip: Customize this sequence to what works best for you. The key is consistency.",
+      "estimatedMinutes": 15,
+      "difficulty": "beginner",
+      "xpReward": 20,
+      "isActive": true,
+      "order": 1
+    },
+    {
+      "id": "eef11b95-bb2d-4b69-a8ff-8be02531a03e",
+      "name": "Tomorrow List",
+      "description": "Capture tomorrow's tasks to clear your mind before sleep",
+      "instructions": "Before bed, take 5 minutes to write down everything you need to do tomorrow:\n1. Grab a notepad or open your notes app\n2. Write down all tasks, appointments, and reminders for tomorrow\n3. Prioritize the top 3 most important items\n4. Once complete, close the list and set it aside\n5. Remind yourself: \"Tomorrow's tasks are captured. I can let go now.\"\n\nThis practice helps your mind release the mental load of remembering, allowing for deeper sleep.",
+      "estimatedMinutes": 5,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 2
+    },
+    {
+      "id": "70268487-da92-4c88-a974-f3d60c65b951",
+      "name": "Morning Light Check",
+      "description": "Get natural light exposure within your optimal morning window",
+      "instructions": "Within 30-60 minutes of waking up:\n1. Step outside or open curtains to let natural light in\n2. Spend 5-10 minutes in natural light (even on cloudy days)\n3. If possible, combine with a short walk or stretching\n4. Avoid sunglasses during this time to maximize light exposure\n5. Notice how the light affects your alertness and mood\n\nMorning light helps reset your circadian rhythm and improves sleep quality the following night.",
+      "estimatedMinutes": 10,
+      "difficulty": "beginner",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 3
+    },
+    {
+      "id": "9f36dd46-827f-41ec-a5c7-89ca1465212e",
+      "name": "Weekly Sleep Pattern Review",
+      "description": "Review your sleep trends without judgment, just awareness",
+      "instructions": "Once a week, take a few minutes to reflect on your sleep patterns:\n1. Think back on the past week's sleep - no need for exact times\n2. Note any patterns: Which nights felt restful? Which didn't?\n3. Consider what might have influenced better nights (earlier wind-down, less caffeine, etc.)\n4. Identify one small adjustment to try next week\n5. Remember: This is about awareness, not perfection\n\nThe goal is simple visibility into trends, helping you gradually optimize your rest.",
+      "estimatedMinutes": 5,
+      "difficulty": "beginner",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 4
+    },
+    {
+      "id": "c1cfc9f7-9c71-4765-a3c0-6167d9b72067",
+      "name": "Emotional Decompression",
+      "description": "Clear emotional residue before sleep to reduce rumination and allow smoother emotional processing during REM",
+      "instructions": "Right before bed, take 90 seconds to ask yourself three single-line questions:\n\n1. What emotion am I still carrying from today?\n\n2. What is the smallest next step I can take tomorrow for this?\n\n3. Can I set this down for tonight?\n\nThis practice clears emotional residue before sleep, rather than leaving it for your 3 a.m. mind to deal with. It reduces rumination, quiets the amygdala, and allows smoother emotional processing during REM.",
+      "estimatedMinutes": 2,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 5
+    },
+    {
+      "id": "fe7a1963-d440-495b-94a5-a77b35d47079",
+      "name": "Walk the 1:1",
+      "description": "Transform one-on-one meetings into walking meetings for better connection and creativity",
+      "instructions": "Take your next one-on-one meeting as a walking meeting:\n\n1. Suggest a walking meeting to your colleague or team member\n2. Choose a safe, comfortable route - around the building, a nearby park, or even indoor hallways\n3. Keep a comfortable pace that allows easy conversation\n4. Notice how the movement affects the conversation dynamic\n\nTim Cook of Apple is a prime example of this practice. People often open up more easily when their body is in motion, making these conversations more productive and meaningful.",
+      "estimatedMinutes": 15,
+      "difficulty": "beginner",
+      "xpReward": 20,
+      "isActive": true,
+      "order": 1
+    },
+    {
+      "id": "9a0dd287-14b3-4642-9a03-30111fcc477a",
+      "name": "The 90-Second Shakeout",
+      "description": "Quick movement between calls to restore focus and reduce stress",
+      "instructions": "Between calls or tasks, stand up and move for 90 seconds:\n\n1. Set a reminder between meetings or after focused work sessions\n2. Stand up from your desk\n3. Choose your movement: jumping jacks, stretches, a quick indoor lap, or shake out your limbs\n4. Move with intention for at least 90 seconds\n5. Return to your work refreshed\n\nAndrew Huberman notes that even two to three minutes of light movement can help restore focus and reduce stress-related chemistry in the body.",
+      "estimatedMinutes": 2,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 2
+    },
+    {
+      "id": "73ba8164-e01a-4133-b52c-880f260f74ec",
+      "name": "Stairs Before Elevators",
+      "description": "Use stairs as built-in bursts of cardio that require no extra planning",
+      "instructions": "Make stairs your default choice:\n\n1. Whenever you encounter stairs and an elevator, choose the stairs\n2. Start with 1-2 floors if you're new to this practice\n3. Gradually increase as it becomes habit\n4. Use the climb as a moment of mindfulness - focus on your breath and movement\n5. Celebrate these small wins throughout your day\n\nThese are built-in bursts of cardio that require no extra planning and add up significantly over time.",
+      "estimatedMinutes": 3,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 3
+    },
+    {
+      "id": "3251d898-dd28-43dc-b7b2-4999b3b91ef4",
+      "name": "The Commute Swap",
+      "description": "Transform travel time into movement time",
+      "instructions": "Add movement to your commute:\n\n1. If you drive: Park farther away from your destination\n2. If you take transit: Alight one stop earlier and walk the rest\n3. If possible: Walk or cycle for part or all of your commute\n4. Use this time for podcast listening, reflection, or simply being present\n\nTransforming travel time into movement time accumulates rapidly. Even 10 extra minutes of walking each way adds up to over 3 hours of movement per week.",
+      "estimatedMinutes": 10,
+      "difficulty": "beginner",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 4
+    },
+    {
+      "id": "57fb82da-0bc9-4676-9927-8ed4a593cfb8",
+      "name": "The Mood Boost Button",
+      "description": "Use 10 minutes of brisk movement as a reset switch for mood and attention",
+      "instructions": "When you need a mood or focus reset:\n\n1. Notice when you're feeling low energy, stressed, or unfocused\n2. Commit to just 10 minutes of brisk movement\n3. Walk briskly, do jumping jacks, dance, or any movement that gets your heart rate up\n4. Focus on the physical sensations rather than your thoughts\n5. Notice the shift in your mood and attention afterward\n\nNeuroscientist Wendy Suzuki calls exercise \"the most transformative thing you can do for your brain today.\" Even ten minutes of brisk movement works like a reset switch for mood and attention.",
+      "estimatedMinutes": 10,
+      "difficulty": "beginner",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 5
+    },
+    {
+      "id": "5676daca-1664-43d2-a525-df49a63f663a",
+      "name": "Evening Unwind Lap",
+      "description": "A gentle walk after dinner to signal your nervous system to shift out of work mode",
+      "instructions": "Take a relaxing walk after your evening meal:\n\n1. After dinner, step outside for a 5-10 minute walk\n2. Leave your phone behind or keep it on silent\n3. Walk at a gentle, relaxed pace - this isn't exercise, it's unwinding\n4. Notice the evening air, sounds, and any shift in your body tension\n5. Use this as a clear transition from work mode to rest mode\n\nThis gentle movement signals your nervous system to shift out of work mode, aiding digestion and preparing you for a restful evening.",
+      "estimatedMinutes": 10,
+      "difficulty": "beginner",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 6
+    },
+    {
+      "id": "fb367539-ce67-4ca2-8d50-400bdf7d5019",
+      "name": "The EQ Recharge",
+      "description": "A 90-second micro-movement ritual that resets your emotional state, boosts attention, and recharges your EQ capacity",
+      "instructions": "1. Forward Movement (20 seconds)\nWalk on the spot or take a few steps.\nForward motion signals safety and reduces stress chemistry.\n\n2. Shoulder and Spine Mobilization (20 seconds)\nTwo shoulder rolls back, two forward.\nGentle torso twist left and right.\nReleases upper body tension that quietly amplifies irritability.\n\n3. Long Exhale Reset (30 seconds)\nThree breaths:\nInhale for 4 seconds, hold for 1, exhale for 6 seconds.\nThis lowers amygdala reactivity and sharpens the prefrontal cortex.\n\n4. Stillness Check-In (20 seconds)\nStand grounded.\nAsk: \"What state am I in right now?\"\nLet the reset consolidate.\n\nUse it before big meetings, decision-making, creative work, or any time your energy dips.",
+      "estimatedMinutes": 2,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 7
+    },
+    {
+      "id": "c7d399c2-a44d-4108-928c-d142d06b2c89",
+      "name": "Screen Sunset",
+      "description": "No screens 30 minutes before bed to allow natural melatonin production",
+      "instructions": "Implement a screen-free wind-down period:\n\n1. Set a reminder 30 minutes before your target bedtime\n2. Put away all screens - phone, tablet, laptop, TV\n3. Switch to low lighting in your space\n4. Use this time for reading, stretching, or quiet conversation\n\nBlue light delays melatonin production. Huberman Lab research shows that even 10 minutes of bright light at night can push your sleep cycle back by an hour.",
+      "estimatedMinutes": 30,
+      "difficulty": "beginner",
+      "xpReward": 25,
+      "isActive": true,
+      "order": 6
+    },
+    {
+      "id": "14e6b899-7a0a-46a5-9174-a4a4ada8fcfc",
+      "name": "First Light Walk",
+      "description": "Step outside within an hour of waking to reset your circadian rhythm",
+      "instructions": "Get natural light exposure first thing in the morning:\n\n1. Within an hour of waking, step outside\n2. Spend 5-10 minutes in natural daylight (even on cloudy days)\n3. Let the light hit your eyes naturally (no sunglasses)\n4. Combine with a short walk if possible\n\nAndrew Huberman calls this the single most powerful signal to align your body clock. Morning light exposure sets up better sleep that night.",
+      "estimatedMinutes": 10,
+      "difficulty": "beginner",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 7
+    },
+    {
+      "id": "89505c21-ff2c-41df-b643-5a3db40627b5",
+      "name": "Caffeine Cutoff",
+      "description": "Have your last coffee by 2 p.m. to protect your REM sleep",
+      "instructions": "Set a daily caffeine cutoff time:\n\n1. Track when you typically have caffeine (coffee, tea, energy drinks, chocolate)\n2. Set 2 p.m. as your cutoff - no caffeine after this time\n3. If you need an afternoon pick-me-up, try a short walk or cold water instead\n4. Notice how your sleep quality improves over the following week\n\nMatt Walker notes caffeine lingers in the system for up to 8 hours, cutting into the very sleep stage that regulates emotions.",
+      "estimatedMinutes": 1,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 8
+    },
+    {
+      "id": "619c2124-bca2-4732-b4c2-150808640214",
+      "name": "EQ Nap",
+      "description": "A 10-20 minute midday nap to restore alertness and steady mood",
+      "instructions": "Take a strategic power nap:\n\n1. Find a quiet, comfortable spot during your midday energy dip\n2. Set a timer for 10-20 minutes (no longer to avoid sleep inertia)\n3. Close your eyes and relax - even if you don't fully sleep, the rest helps\n4. Upon waking, give yourself a minute before resuming activities\n\nNASA found a 26-minute nap improved pilot alertness by 54% and performance by 34%. Even a short rest restores emotional equilibrium.",
+      "estimatedMinutes": 20,
+      "difficulty": "beginner",
+      "xpReward": 20,
+      "isActive": true,
+      "order": 9
+    },
+    {
+      "id": "44cd99aa-af86-4d36-a01e-4ec0e6c059e4",
+      "name": "The Tomorrow List",
+      "description": "Write down tomorrow's top three tasks so your brain stops rehearsing them at 2 a.m.",
+      "instructions": "Clear your mental to-do list before bed:\n\n1. Take 2 minutes before bed with a notepad or notes app\n2. Write down your top three tasks for tomorrow\n3. Add any other items weighing on your mind\n4. Close the list and set it aside\n5. Tell yourself: \"These are captured. I can let go now.\"\n\nThis simple practice stops your brain from rehearsing tasks at 2 a.m., allowing for deeper, more restorative sleep.",
+      "estimatedMinutes": 2,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 10
+    },
+    {
+      "id": "0d27f68e-99ad-4167-9039-7c7b186d369a",
+      "name": "The 60-Second Sink Reset",
+      "description": "A calming warm water ritual to signal your nervous system it's time for sleep",
+      "instructions": "Before bed, perform this simple calming ritual:\n\n1. Run comfortably warm water at your sink\n2. Place your hands under the water for 30-60 seconds\n3. Breathe slowly and deeply throughout\n4. Keep your full attention on the sensations in your hands\n5. Notice the warmth, the water flow, your breath\n\nThis practice activates your parasympathetic nervous system, signaling safety and relaxation to prepare your body for sleep.",
+      "estimatedMinutes": 1,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 11
+    },
+    {
+      "id": "7e60fb28-0d63-473d-8c6f-629f9b3a9c53",
+      "name": "Keep One Micro-Promise",
+      "description": "Make and keep one small commitment each day to build your trust account",
+      "instructions": "Each day, make and keep one micro-promise:\n\n1. Choose a small, specific commitment you can keep today\n2. If you anticipate a delay, signal it early with a revised time and scope\n3. Follow through on your commitment exactly as stated\n4. Notice how it feels to complete what you said you would\n\nThese are small deposits in your trust account that compound over time.",
+      "estimatedMinutes": 5,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 1
+    },
+    {
+      "id": "1fcb2e7b-773c-4fe1-aed4-a2dd9636bdf2",
+      "name": "State Your Intent",
+      "description": "Communicate your goal clearly in one line when making key decisions",
+      "instructions": "Before making a key decision, state your intent clearly:\n\n1. Pause before announcing or explaining a decision\n2. Formulate a single, clear sentence: \"My goal here is ___.\"\n3. Share this intent statement before diving into details\n4. Invite questions or concerns about the stated goal\n\nPeople trust clarity more than assumptions. This simple practice prevents misunderstandings.",
+      "estimatedMinutes": 2,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 2
+    },
+    {
+      "id": "2d6d4a00-a6f1-4cd5-8a5e-e1c0dda5c828",
+      "name": "Share Decision Notes",
+      "description": "Document and share decision criteria upfront, and close the loop when things change",
+      "instructions": "Create transparency around your decision-making:\n\n1. Before deciding, write down your key criteria\n2. Share these criteria with stakeholders upfront\n3. When new information changes the decision, communicate it clearly\n4. Explain how and why the decision has changed\n5. Close the loop so people understand the evolution\n\nThis builds trust through transparency and predictability.",
+      "estimatedMinutes": 5,
+      "difficulty": "intermediate",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 3
+    },
+    {
+      "id": "fe17cc9f-b313-4817-ab58-c29e18ab2b22",
+      "name": "Fast Repair Sequence",
+      "description": "Quickly repair trust when mistakes happen using a structured approach",
+      "instructions": "When trust is damaged, use this fast repair sequence:\n\n1. Acknowledge the mistake clearly and specifically\n2. Describe the impact it had on others\n3. Fix what you can right now\n4. Explain how you will prevent a repeat\n5. Check if anything remains unresolved\n\nQuick, genuine repair often strengthens trust beyond its original level.",
+      "estimatedMinutes": 5,
+      "difficulty": "intermediate",
+      "xpReward": 20,
+      "isActive": true,
+      "order": 4
+    },
+    {
+      "id": "7ce51f0d-d972-49e1-a742-c403df3e57b0",
+      "name": "No-Surprise Rule",
+      "description": "Share direction early so people can react while changes are still easy",
+      "instructions": "Practice proactive transparency:\n\n1. When you see a direction forming, share it early\n2. Give people time to react and provide input\n3. Incorporate feedback while changes are still inexpensive\n4. Communicate updates as the direction evolves\n5. Let final decisions feel like natural progressions, not surprises\n\nThis builds trust through consistent, predictable communication.",
+      "estimatedMinutes": 5,
+      "difficulty": "beginner",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 5
+    },
+    {
+      "id": "56522117-6a87-461b-9bed-42c44cd24b34",
+      "name": "Strengthen Self-Trust",
+      "description": "Keep one personal promise before 10 a.m. to build internal reliability",
+      "instructions": "Build self-trust through morning commitments:\n\n1. Choose one small promise to yourself: a short walk, a written note, or a preparation ritual\n2. Complete it before 10 a.m.\n3. Notice how it feels to honor your own commitment\n4. Let this practice anchor your day\n\nThe way you treat your own commitments often echoes in how you treat others.",
+      "estimatedMinutes": 10,
+      "difficulty": "beginner",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 6
+    },
+    {
+      "id": "d036dab6-d21d-455e-917c-fe86d1574cc2",
+      "name": "Trust Thermometer",
+      "description": "Spot the micro-moments that warm or cool trust during your day",
+      "instructions": "At the end of your workday, take 60 seconds for this reflection:\n\n1. Ask yourself: \"Where did trust warm up today?\"\n   Write one word or short phrase.\n\n2. Ask yourself: \"Where did trust cool down today?\"\n   Write one word or short phrase.\n\nThis practice builds trust literacy, strengthens self-awareness, and keeps small issues from becoming tomorrow's friction.",
+      "estimatedMinutes": 1,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 7
+    },
+    {
+      "id": "b83b7163-e13b-44cb-a10e-df39e60c4292",
+      "name": "Mood Check-Ins",
+      "description": "Ask yourself three times a day: What is my inner weather?",
+      "instructions": "Practice emotional awareness throughout the day:\n\n1. Set three check-in times: morning, midday, and evening\n2. At each check-in, ask: \"What's my inner weather?\"\n3. Label it with a weather metaphor: Sunny, cloudy, humid, stormy?\n4. Simply notice without judgment\n\nThis brings emotions into awareness before they leak out into your interactions.",
+      "estimatedMinutes": 1,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 1
+    },
+    {
+      "id": "147bf164-006f-40e6-81c1-2110e4915415",
+      "name": "Name It to Tame It",
+      "description": "Label strong emotions precisely to reduce their intensity",
+      "instructions": "When a strong emotion hits, practice affect labeling:\n\n1. Pause and notice the emotion arising\n2. Label it precisely: \"I feel anxious.\" \"I feel irritated.\" \"I feel overwhelmed.\"\n3. Be specific - \"frustrated\" is more useful than \"bad\"\n4. Notice how naming the emotion shifts its intensity\n\nResearch shows affect labeling reduces amygdala activation and restores prefrontal clarity.",
+      "estimatedMinutes": 1,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 2
+    },
+    {
+      "id": "c9a8690b-15b1-46bd-a555-f99c7e71bed8",
+      "name": "The Two-Minute Pause",
+      "description": "A prefrontal warm-up before key meetings or conversations",
+      "instructions": "Before a key meeting or conversation, take 120 seconds to write:\n\n1. \"Right now, I'm feeling...\"\n2. \"My energy is...\"\n3. \"My intention is...\"\n\nThis short prefrontal warm-up breaks autopilot and resets your response system. It helps you show up intentionally rather than reactively.",
+      "estimatedMinutes": 2,
+      "difficulty": "beginner",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 3
+    },
+    {
+      "id": "94a81c9f-c69b-49a2-a667-e68014024ceb",
+      "name": "Micro-Feedback Moment",
+      "description": "Ask one trusted peer weekly for something you may not notice about yourself",
+      "instructions": "Once a week, ask one trusted peer:\n\n\"What's one thing I do that I may not notice?\"\n\n1. Choose someone who observes you in action\n2. Ask the question genuinely, without defensiveness\n3. Listen fully without explaining or justifying\n4. Thank them and reflect on what you heard\n\nThis keeps external self-awareness sharp and gently exposes blind spots.",
+      "estimatedMinutes": 5,
+      "difficulty": "intermediate",
+      "xpReward": 20,
+      "isActive": true,
+      "order": 4
+    },
+    {
+      "id": "4a6d0115-db85-4efb-9309-777128cc9ac6",
+      "name": "End-of-Day Reflection Line",
+      "description": "Write one sentence to capture your emotional pattern for the day",
+      "instructions": "At the end of each day, write a single sentence:\n\n\"Today I felt ___ when ___ happened, and I responded by ___.\"\n\nKeep it under 20 words. Over time, patterns emerge:\n- Your common triggers\n- Your typical tendencies\n- Recurring emotional loops\n\nThis simple practice builds self-knowledge through daily documentation.",
+      "estimatedMinutes": 2,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 5
+    },
+    {
+      "id": "9f5712bd-8d83-4fa2-b7bd-a462bb04ee96",
+      "name": "The Best-Self Snapshot",
+      "description": "A quick alignment ritual to shift from autopilot to intentional",
+      "instructions": "Take 60-75 seconds to compare your best self with your current self:\n\n1. Best-Self Frame (15 sec)\n   Ask: \"How would my best self show up here?\"\n\n2. Real-Self Scan (20 sec)\n   Notice your current tone, energy, and emotional state.\n\n3. Spot the Gap (20 sec)\n   Identify the one key difference between the two.\n\n4. Micro-Shift (10-15 sec)\n   Adjust one thing: breath, pace, posture, or tone.\n\nUse this before important conversations, decisions, or when emotional undercurrents feel strong.",
+      "estimatedMinutes": 1,
+      "difficulty": "beginner",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 6
+    },
+    {
+      "id": "0ee7bd96-3508-4e7b-8553-375f11e1a7a6",
+      "name": "90-Second Reset",
+      "description": "Pause and breathe for 90 seconds when emotion spikes",
+      "instructions": "When emotion spikes, use this 90-second reset:\n\n1. Pause whatever you're doing\n2. Take slow, deep breaths for about 90 seconds\n3. Name what you feel: \"anger,\" \"anxiety,\" \"frustration\"\n4. Choose one steadying action before you respond\n\nThe 90-second window allows the initial neurochemical surge to pass, giving your prefrontal cortex time to come back online.",
+      "estimatedMinutes": 2,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 1
+    },
+    {
+      "id": "8dec3d81-0f0c-456b-b7ad-97b9977a7b0a",
+      "name": "If-Then Planning",
+      "description": "Create simple rules for emotional triggers to turn reactivity into predictable responses",
+      "instructions": "Create pre-set scripts for your common triggers:\n\n1. Identify a recurring emotional trigger\n2. Create a simple if-then rule:\n   \"If I'm interrupted, then I'll note my point and continue calmly.\"\n   \"If I feel criticized, then I'll take one breath before responding.\"\n   \"If I'm running late, then I'll send a quick update and focus on arriving safely.\"\n\nThese pre-set scripts turn reactivity into predictable, intentional responses.",
+      "estimatedMinutes": 5,
+      "difficulty": "intermediate",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 2
+    },
+    {
+      "id": "d16a560d-e3e6-4b5b-a166-ab00477ed162",
+      "name": "Active Recovery Rituals",
+      "description": "Take short breaks every 90 minutes to reset your nervous system",
+      "instructions": "Build recovery into your day:\n\n1. Set reminders every 90 minutes during focused work\n2. Take a 5-10 minute break to reset your nervous system\n3. Choose a recovery activity:\n   - A quick stretch\n   - A short walk\n   - A screen-free pause\n   - A few minutes of fresh air\n\nThese breaks keep your emotional bandwidth intact throughout the day.",
+      "estimatedMinutes": 5,
+      "difficulty": "beginner",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 3
+    },
+    {
+      "id": "1dac8211-90a6-4a25-a91d-2fde40d9d790",
+      "name": "Cognitive Reframing",
+      "description": "Ask if there is another way to see a triggering situation",
+      "instructions": "When a thought triggers emotion, practice reframing:\n\n1. Notice the thought that's creating emotional charge\n2. Ask: \"Is there another way to see this?\"\n3. Generate at least one alternative interpretation\n4. Notice how the emotional intensity shifts\n\nA small shift in interpretation often dissolves half of the emotional charge, freeing up mental resources.",
+      "estimatedMinutes": 2,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 4
+    },
+    {
+      "id": "5d8af4ec-460c-4649-9b72-a95a934a0adb",
+      "name": "5-4-3-2-1 Grounding Reset",
+      "description": "Use your senses to anchor back to the present moment",
+      "instructions": "When your mind starts spiraling, use this sensory grounding:\n\n5 things you SEE - Look around and name them\n4 things you can TOUCH - Feel different textures\n3 things you HEAR - Listen for distinct sounds\n2 things you SMELL - Notice any scents\n1 thing you TASTE - Notice the taste in your mouth\n\nThis practice pulls your mind out of spiraling thoughts and anchors you firmly in the present moment.",
+      "estimatedMinutes": 2,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 5
+    },
+    {
+      "id": "e2adcf28-b71f-4440-bbd7-281c203520e4",
+      "name": "Voluntary Discomfort",
+      "description": "Introduce small, controlled discomforts to strengthen emotional range",
+      "instructions": "Practice Stoic micro-training by introducing small discomforts:\n\nChoose one small, controlled discomfort:\n- Cold water at the end of your shower\n- Skipping a snack you automatically reach for\n- Sitting with boredom instead of checking your phone\n- Walking in slightly uncomfortable weather\n\nNotice your resistance, then move through it anyway.\n\nThis builds emotional range and discipline, expanding your capacity to handle larger challenges.",
+      "estimatedMinutes": 5,
+      "difficulty": "intermediate",
+      "xpReward": 20,
+      "isActive": true,
+      "order": 6
+    },
+    {
+      "id": "9bd16d87-4f46-4f65-b21e-ff1a2b8da2e6",
+      "name": "The Emotional Altimeter",
+      "description": "Gauge your emotional altitude and adjust before responding",
+      "instructions": "Take 75 seconds to check and adjust your emotional state:\n\n1. Check Your Altitude (15 seconds)\n   Scan your emotional intensity on a scale of 1 to 10.\n   Ask: \"Where am I right now?\"\n   Example: \"I'm at a 7 in frustration.\"\n\n2. Assess Turbulence Risk (20 seconds)\n   Ask: \"What level does this situation need from me?\"\n   Example: A difficult conversation might need a 3 or 4, not a 7.\n\n3. Adjust Your Altitude (40 seconds)\n   Use a micro-adjustment to shift toward the right range:\n   - Long exhale to reduce emotional height\n   - Postural reset to steady your body\n   - One cognitive reframe (\"What else could be true?\")\n   - A single grounding action (touching a surface, slowing speech)",
+      "estimatedMinutes": 2,
+      "difficulty": "intermediate",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 7
+    },
+    {
+      "id": "0c3c802f-49bf-4a35-baf3-5b01e6fea9d3",
+      "name": "Daily Why Check-In",
+      "description": "Write one sentence each morning answering why your work matters today",
+      "instructions": "Each morning, write one sentence that answers:\n\n\"Why does my work matter today?\"\n\nExamples:\n- \"Today I'm building something that will help my team succeed.\"\n- \"This presentation will clarify our direction for the quarter.\"\n- \"My focus today protects time for what matters most.\"\n\nThis anchors your effort in purpose and primes intrinsic motivation for the day ahead.",
+      "estimatedMinutes": 2,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 1
+    },
+    {
+      "id": "15049fe3-9d7d-4fa7-a737-def60d44b2e8",
+      "name": "Small Wins Strategy",
+      "description": "Break big goals into daily milestones and acknowledge each one",
+      "instructions": "Structure your work around small wins:\n\n1. Take your current big goal\n2. Break it into daily or weekly milestones\n3. Track your progress visibly\n4. Acknowledge each milestone when you complete it\n5. Celebrate briefly before moving to the next\n\nSmall accomplishments keep momentum alive by giving the brain regular hits of progress. Progress is the most powerful motivator.",
+      "estimatedMinutes": 5,
+      "difficulty": "beginner",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 2
+    },
+    {
+      "id": "20bde6eb-e6fc-4bfa-b364-75e2cbdba192",
+      "name": "End-State Visualization",
+      "description": "Visualize the outcome you are working toward in clear, concrete detail",
+      "instructions": "Spend 2-3 minutes visualizing your goal:\n\n1. Close your eyes and relax\n2. Picture the outcome you're working toward in vivid detail\n3. See the specific results: the completed project, the successful meeting, the achievement\n4. Engage all senses: What do you see, hear, feel?\n5. Notice how it feels to have accomplished it\n\nAthletes do it. Innovators do it. The brain responds to imagined success by preparing you for real effort.",
+      "estimatedMinutes": 3,
+      "difficulty": "beginner",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 3
+    },
+    {
+      "id": "a9528d10-e161-4020-ab94-c8de6854bb22",
+      "name": "Reframe Setbacks",
+      "description": "Shift from \"I failed\" to \"What did I learn?\" to convert frustration into fuel",
+      "instructions": "When you experience a setback:\n\n1. Notice the initial frustration or disappointment\n2. Pause before spiraling into self-criticism\n3. Ask: \"What did I learn from this?\"\n4. Write down one specific insight or adjustment\n5. Apply that learning to your next attempt\n\nThis converts frustration into useful information, preventing motivational dips from spiraling into emotional ones.",
+      "estimatedMinutes": 2,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 4
+    },
+    {
+      "id": "2229a9fa-7833-43f7-8032-f064bb48a72c",
+      "name": "The Five-Minute Start",
+      "description": "Commit to just five minutes on any task you are avoiding",
+      "instructions": "When facing resistance to a task:\n\n1. Commit to just five minutes of work\n2. Set a timer\n3. Start the task - no matter how small the first step\n4. When the timer ends, decide if you want to continue\n\nOnce you start, inertia fades and motivation catches up with action. The hardest part is always beginning.",
+      "estimatedMinutes": 5,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 5
+    },
+    {
+      "id": "ef0be006-b3f7-42e4-8a30-eda70e54b720",
+      "name": "Effort Rituals",
+      "description": "Create a simple pre-work ritual to signal your brain it is time to focus",
+      "instructions": "Build a personal effort ritual:\n\n1. Choose a simple, repeatable pre-work action:\n   - A specific cup of tea or coffee\n   - A particular playlist or song\n   - A brief breathing practice\n   - Organizing your desk in a specific way\n   \n2. Perform this ritual consistently before focused work\n3. Let it become a signal to your brain: \"It's time to engage.\"\n\nOver time, the ritual itself primes your mind for productive effort.",
+      "estimatedMinutes": 5,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 6
+    },
+    {
+      "id": "2da5160c-615a-4789-b6e0-fbbf0d860aad",
+      "name": "The Mode Switch",
+      "description": "A quick identity reset that boosts motivation by shifting into the right version of yourself",
+      "instructions": "Take 45 seconds to switch into the right mode:\n\n1. Choose Your Mode (10 seconds)\n   Pick the identity you need right now:\n   The Starter, The Builder, The Finisher, The Strategist,\n   The Listener, The Stabilizer, The Explorer.\n\n2. Embody It (10 seconds)\n   Adopt the posture that mode would take.\n   Straight spine, steady gaze, shoulders relaxed.\n\n3. State the Cue (10 seconds)\n   Say: \"I am the Finisher right now,\" or whatever matches your mode.\n\n4. Take One Step (15 seconds)\n   Do the first small action that mode would take.\n   Open the file, write one line, send the message.\n\nUse this when you feel stuck or need a surge of focused effort.",
+      "estimatedMinutes": 1,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 7
+    },
+    {
+      "id": "be724691-0b6f-4379-a5c9-74a2021e61e5",
+      "name": "Raise the Bar",
+      "description": "Review completed projects and set the next-level standard",
+      "instructions": "At the end of each project, take 10 minutes:\n\n1. Note one thing to scale (what worked well)\n2. Note one thing to fix (what needs improvement)\n3. Write the next-level standard in one line\n4. Schedule the first step toward that standard\n\nThis ritual prevents complacency and keeps your standards evolving.",
+      "estimatedMinutes": 10,
+      "difficulty": "intermediate",
+      "xpReward": 20,
+      "isActive": true,
+      "order": 1
+    },
+    {
+      "id": "145d2bb9-514a-4d22-af2c-fea5d23222af",
+      "name": "Failure Reframe",
+      "description": "Use Signal-Skill-Step to transform setbacks into growth",
+      "instructions": "After a miss, spend 5 minutes on Signal-Skill-Step:\n\n1. SIGNAL: What did this reveal about my approach or the situation?\n2. SKILL: What skill was missing or underdeveloped?\n3. STEP: What will I try differently within the next 7 days?\n\nThis transforms failure from an emotional setback into actionable intelligence.",
+      "estimatedMinutes": 5,
+      "difficulty": "intermediate",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 2
+    },
+    {
+      "id": "30a9ffb6-eb8f-4396-8341-79e1552cae65",
+      "name": "Effort Metrics",
+      "description": "Track 1-2 input metrics that drive your results",
+      "instructions": "Identify and track input metrics:\n\n1. Choose 1-2 efforts that drive results:\n   - 90-min deep work blocks per day\n   - Number of customer calls per week\n   - Hours of practice or learning\n\n2. Track these inputs daily\n3. Review weekly beside your outputs\n4. Adjust inputs based on output correlation\n\nFocus on what you can control (effort) to influence what you want (results).",
+      "estimatedMinutes": 5,
+      "difficulty": "beginner",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 3
+    },
+    {
+      "id": "781c700c-00c2-45be-82fe-dcfd7767e9e5",
+      "name": "Progress Journal",
+      "description": "Weekly log of wins, metrics, and planned improvements",
+      "instructions": "Each week, take 10 minutes to log:\n\n1. One concrete win from this week\n2. One metric delta versus last month (what improved?)\n3. One 1% upgrade for next week\n\nThis creates a visible record of progress and keeps improvement intentional rather than accidental.",
+      "estimatedMinutes": 10,
+      "difficulty": "beginner",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 4
+    },
+    {
+      "id": "968af191-d23e-4ccd-832c-173b231b146b",
+      "name": "If-Then Friction Plan",
+      "description": "Pre-write rules to handle common obstacles",
+      "instructions": "Write three if-then rules to handle friction:\n\nExamples:\n- \"If stuck for 15 minutes, then ask for help or switch tasks.\"\n- \"If ping during deep work, then mute until done.\"\n- \"If energy drops, then take a 5-minute walk.\"\n\nPost these rules where you work. Pre-decided responses remove the need for in-the-moment willpower.",
+      "estimatedMinutes": 5,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 5
+    },
+    {
+      "id": "0a3e4c87-51f2-4035-9a61-c100fcd5e02c",
+      "name": "Recovery Micro-Commit",
+      "description": "Protect one non-negotiable that sustains your performance",
+      "instructions": "Pick one non-negotiable recovery practice:\n\n- A sleep cutoff time\n- A short daily walk\n- No inbox before a certain hour\n- A screen-free wind-down period\n\nTrack your streak. Protecting this single commitment protects your capacity to achieve.",
+      "estimatedMinutes": 5,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 6
+    },
+    {
+      "id": "1c359d81-992e-401b-aca1-9bd0019d8484",
+      "name": "Ten Up Tomorrow",
+      "description": "Turn today's miss into a 10% better next attempt",
+      "instructions": "When you miss a goal, take 60-90 seconds:\n\n1. Name the miss (10s): \"Missed ___ today.\"\n2. Name your state (10s): \"I feel ___.\"\n3. Pick the Ten Up lever (15s): One change likely to lift quality by ~10%\n4. Timebox it (15s): Add a 10-15 min block to tomorrow with the task in the title\n5. Place a cue (10-20s): A visible reminder where the work starts\n\nThis turns misses into momentum for tomorrow.",
+      "estimatedMinutes": 2,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 7
+    },
+    {
+      "id": "2007d676-0920-4f37-9e66-040a15a29211",
+      "name": "The 3-Second Pause",
+      "description": "Before speaking, pause to scan faces and body language",
+      "instructions": "Before you speak in any conversation or meeting:\n\n1. Pause for 3 seconds\n2. Scan the faces around you\n3. Notice body language and energy levels\n4. Adjust your approach based on what you observe\n\nThis brief pause prevents misreads and helps you enter conversations with awareness rather than assumption.",
+      "estimatedMinutes": 1,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 1
+    },
+    {
+      "id": "8194315a-cc7a-4724-9c1f-eb858abb5f38",
+      "name": "Who Hasn't Spoken?",
+      "description": "Notice who is silent and invite them in",
+      "instructions": "During meetings or group conversations:\n\n1. Scan the room for who hasn't contributed\n2. Notice if someone seems to want to speak but hesitates\n3. Create an opening: \"I'd love to hear your thoughts on this...\"\n4. Make space without putting anyone on the spot\n\nThis practice ensures diverse voices are heard and builds psychological safety.",
+      "estimatedMinutes": 2,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 2
+    },
+    {
+      "id": "a53f2346-b50e-4efb-ab73-23f50f9255d2",
+      "name": "Mirror Moment",
+      "description": "Check your own state before any interaction",
+      "instructions": "Before any interaction, take 30 seconds to check:\n\n1. My mood right now is...\n2. My energy level is...\n3. My assumptions going in are...\n\nKnowing your own state helps you separate what you're bringing from what's actually happening in the room.",
+      "estimatedMinutes": 1,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 3
+    },
+    {
+      "id": "3e0a997d-6304-49b8-a103-bcf9f0d83bdf",
+      "name": "Emotion Scan: Spot 3 Cues",
+      "description": "During conversation, note three non-verbal signals",
+      "instructions": "During any important conversation, actively notice:\n\n1. One micro-expression (a flicker of emotion on the face)\n2. One posture shift (leaning in, crossing arms, pulling back)\n3. One tone change (speed, volume, pitch variation)\n\nTraining yourself to spot these cues builds your social perception over time.",
+      "estimatedMinutes": 3,
+      "difficulty": "beginner",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 4
+    },
+    {
+      "id": "a0d55793-e394-49ab-b824-9c434f0942bd",
+      "name": "Three-Minute Active Listening",
+      "description": "Give someone three uninterrupted minutes, then paraphrase",
+      "instructions": "Practice deep listening:\n\n1. Give someone three uninterrupted minutes to speak\n2. Don't prepare your response while they talk\n3. When they finish, paraphrase the core meaning\n4. Check: \"Did I get that right?\"\n\nThis builds trust and ensures you truly understand before responding.",
+      "estimatedMinutes": 5,
+      "difficulty": "beginner",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 5
+    },
+    {
+      "id": "1ff21df9-84f6-48d0-aab4-c421375f1a27",
+      "name": "Perspective Shift Prompt",
+      "description": "In disagreements, ask what they might be feeling and what you have missed",
+      "instructions": "When you disagree with someone, pause and ask yourself:\n\n1. \"What might they be feeling right now?\"\n2. \"What concerns have I missed?\"\n3. \"What information might they have that I don't?\"\n\nThis mental exercise prevents you from dismissing valid perspectives and helps you respond more constructively.",
+      "estimatedMinutes": 2,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 6
+    },
+    {
+      "id": "e0800fa1-da16-4e2d-a8c8-e32589e8f990",
+      "name": "Moment Map 1-3-1",
+      "description": "A one-minute reset to align with the room and respond wisely",
+      "instructions": "Take 60 seconds before or during any interaction:\n\n1. One word for you: Name your current state\n2. Three cues from others: Spot tone, posture, pace, eye contact, or silence\n3. One adjustment: Choose a single move:\n   - Slow your pace\n   - Soften your tone\n   - Ask an open question\n   - Invite a quiet voice\n\nThis quick map helps you make one smart move based on real-time awareness.",
+      "estimatedMinutes": 1,
+      "difficulty": "beginner",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 7
+    },
+    {
+      "id": "3d850721-5b90-4595-b402-99dddcee3ff7",
+      "name": "Reflective Listening",
+      "description": "Summarize the core point so they feel accurately heard",
+      "instructions": "After someone speaks, practice reflective listening:\n\n1. Listen fully without preparing your response\n2. When they finish, summarize the core point in your own words\n3. Use phrases like: \"So what I'm hearing is...\" or \"It sounds like...\"\n4. Check for accuracy: \"Did I get that right?\"\n\nThis ensures they feel accurately heard before you respond.",
+      "estimatedMinutes": 3,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 1
+    },
+    {
+      "id": "4b16c82b-c749-4548-b5f5-a9b422da72b2",
+      "name": "Emotion Naming",
+      "description": "Name one plausible feeling to show attunement and check accuracy",
+      "instructions": "When someone shares something important:\n\n1. Listen for the emotion beneath their words\n2. Name one plausible feeling: \"That sounds frustrating\" or \"I imagine that felt overwhelming\"\n3. Check accuracy: \"Is that close to what you're experiencing?\"\n4. Let them correct or confirm\n\nNaming emotions shows attunement and helps them feel understood.",
+      "estimatedMinutes": 2,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 2
+    },
+    {
+      "id": "f6665b63-d184-4d9f-9205-0783fa0f8736",
+      "name": "The Empathy Break",
+      "description": "In conflict, take 20 seconds to shift your perspective before responding",
+      "instructions": "When conflict arises:\n\n1. Pause for 20 seconds before responding\n2. Ask yourself: \"What might this look like from their perspective?\"\n3. Consider: \"What pressures or concerns might be driving them?\"\n4. Let this perspective inform your response\n\nThis brief shift often reveals valid concerns you might otherwise dismiss.",
+      "estimatedMinutes": 1,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 3
+    },
+    {
+      "id": "3413e87d-8931-4952-b2c7-83c459e35ecf",
+      "name": "Compassion in Action",
+      "description": "Close the loop on what you learned last time to make care visible",
+      "instructions": "When reconnecting with someone:\n\n1. Remember what they shared last time\n2. Follow up specifically: \"How did that situation with your project turn out?\"\n3. Show you retained what mattered to them\n4. Close the loop on their concerns\n\nThis makes care visible and strengthens the relationship.",
+      "estimatedMinutes": 3,
+      "difficulty": "beginner",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 4
+    },
+    {
+      "id": "52aa439e-5164-4c5f-b724-2bf70765490c",
+      "name": "Need-Aid",
+      "description": "Offer choices to help match the need",
+      "instructions": "When someone needs support:\n\n1. Ask what kind of help would be most useful\n2. Offer choices: \"Would you like me to just listen, help problem-solve, or take something off your plate?\"\n3. Match your response to their stated need\n4. Check if it's working: \"Is this helpful?\"\n\nOffering choices respects autonomy and ensures your help actually helps.",
+      "estimatedMinutes": 2,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 5
+    },
+    {
+      "id": "8d32e4e1-5794-4bcf-a379-eae03ab3c39f",
+      "name": "Empathy Patch",
+      "description": "A two-line upgrade for email or Slack when stakes are high",
+      "instructions": "Before sending a high-stakes message:\n\n1. Read your draft\n2. Add two lines that acknowledge the human on the other end:\n   - One line recognizing their situation or effort\n   - One line expressing appreciation or understanding\n3. Send the upgraded message\n\nThis small patch transforms transactional messages into connection points.",
+      "estimatedMinutes": 2,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 6
+    },
+    {
+      "id": "f01340c7-6c3e-4469-81f7-2f36aeff3da1",
+      "name": "The Human Minute",
+      "description": "A one-minute pre-conversation ritual that centers the person before the problem",
+      "instructions": "Before important conversations, take 60 seconds:\n\n1. Ask yourself: Who is this person to the work?\n2. What might be at stake for them right now?\n3. What constraint are they likely carrying?\n\nThen open the conversation with one human check-in before diving into tasks.\n\nThis expands perspective, calms reactivity, and improves your first move.",
+      "estimatedMinutes": 1,
+      "difficulty": "beginner",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 7
+    },
+    {
+      "id": "903b2083-f359-4a56-8f93-c6f6de0ffde2",
+      "name": "Three-Second Reset",
+      "description": "Pause, name your intent, and deliver the first sentence slowly",
+      "instructions": "Before speaking in important moments:\n\n1. Pause for one breath (3 seconds)\n2. Name your intent in a single word (inform, align, request, support)\n3. Deliver your first sentence slowly and clearly\n\nThis cuts reactivity and sets the tone for the entire conversation.",
+      "estimatedMinutes": 1,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 1
+    },
+    {
+      "id": "7e9184fd-a35b-42b9-8856-6173e8343538",
+      "name": "One-Line Outcome Test",
+      "description": "Draft the outcome before you communicate",
+      "instructions": "Before you write or speak:\n\n1. Draft one sentence: \"For [audience], the outcome is [X] by [date].\"\n2. Use this as your opener or headline\n3. Make everything else support this core outcome\n\nIf you can't write this sentence, you're not ready to communicate yet.",
+      "estimatedMinutes": 2,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 2
+    },
+    {
+      "id": "5e633f6b-ca59-4b04-8f9b-4fd250c58d1a",
+      "name": "Clarity Check",
+      "description": "Ask how your message could be misunderstood and rewrite the risk",
+      "instructions": "Before sending or speaking:\n\n1. Read your message or rehearse your point\n2. Ask: \"How could this be misunderstood or create risk?\"\n3. Identify the line most likely to fail\n4. Rewrite that line for clarity\n\nThis prevents miscommunication before it happens.",
+      "estimatedMinutes": 3,
+      "difficulty": "intermediate",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 3
+    },
+    {
+      "id": "352317e5-54f0-4eb7-8cf1-2f64fad1d082",
+      "name": "Three-Moves Rule",
+      "description": "Organize your message into three memorable steps",
+      "instructions": "Structure any message into three steps that lead to the outcome:\n\n1. The Problem: What needs to change?\n2. The Journey: What's the path or key insight?\n3. The Resolution: What's the action or conclusion?\n\nPeople remember the first, last, and one middle move. Stories bring additional stickiness.",
+      "estimatedMinutes": 5,
+      "difficulty": "intermediate",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 4
+    },
+    {
+      "id": "fef84d2a-9eec-4822-a371-7d1e99e34588",
+      "name": "3W1H Close",
+      "description": "End with Who, What, When, and How to confirm done",
+      "instructions": "End every important communication with 3W1H:\n\n1. WHO owns it\n2. WHAT is due\n3. WHEN it is due\n4. HOW you will confirm done\n\nPut it in writing. This eliminates ambiguity and ensures accountability.",
+      "estimatedMinutes": 2,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 5
+    },
+    {
+      "id": "5e5af981-dfb6-411a-a0b8-10e6d9201c5b",
+      "name": "ETA (Echo Tag Ask)",
+      "description": "A three-beat opener that proves you heard, names the feeling, and moves to action",
+      "instructions": "Use ETA in 60 seconds to align minds fast:\n\n1. ECHO the content in one sentence using their words\n2. TAG the emotion in one word or short phrase\n3. ASK for the next step with a single question or request\n\nExample: \"So the launch is at risk because QA is blocked (echo). That sounds frustrating (tag). What would unblock you fastest? (ask)\"\n\nThis turns noise into a shared problem while validating emotion.",
+      "estimatedMinutes": 1,
+      "difficulty": "beginner",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 6
+    },
+    {
+      "id": "9c559e82-0cbf-478e-aa50-4369a95ba3b4",
+      "name": "The Hot Letter Technique",
+      "description": "Write down your frustration but don't send it - process first",
+      "instructions": "When frustration runs high (inspired by Lincoln):\n\n1. Write down your raw frustration - everything you want to say\n2. Don't send it\n3. Step away for at least an hour\n4. Return and decide what actually matters\n5. Craft a response focused only on what's essential\n\nThis separates the emotional release from the strategic response.",
+      "estimatedMinutes": 10,
+      "difficulty": "beginner",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 1
+    },
+    {
+      "id": "65298f91-8e01-4b42-94e2-9560acc5e80d",
+      "name": "Name the Tension",
+      "description": "Surface unspoken tension to normalize healthy conflict",
+      "instructions": "When you sense tension in a meeting:\n\n1. Acknowledge what you observe: \"I sense some tension here.\"\n2. Invite exploration: \"Should we surface it?\"\n3. Create space for honest discussion\n4. Keep your tone curious, not accusatory\n\nThis normalizes conflict as a healthy part of collaboration rather than something to avoid.",
+      "estimatedMinutes": 2,
+      "difficulty": "intermediate",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 2
+    },
+    {
+      "id": "749d9d48-034e-4ab1-a6c2-9ee80ee08be4",
+      "name": "Yes, And...",
+      "description": "Build on ideas instead of negating them",
+      "instructions": "Borrowed from improv, use \"Yes, and...\" to build:\n\n1. When someone shares an idea, resist the urge to say \"but\"\n2. Start with \"Yes, and what if we also...\"\n3. Add to their idea rather than replacing it\n4. Let the combination of ideas create something neither imagined alone\n\nThis keeps creative momentum and prevents defensive reactions.",
+      "estimatedMinutes": 2,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 3
+    },
+    {
+      "id": "33a56de9-25ce-41c5-b7c0-a211b439a396",
+      "name": "Separate People from the Problem",
+      "description": "Focus on the issue, not personalities",
+      "instructions": "From \"Getting to Yes\" - when conflict arises:\n\n1. Identify the problem separate from the person\n2. Avoid language that assigns blame or character flaws\n3. Use \"we\" language: \"We have a disagreement about timing\"\n4. Keep attacks on the issue, not the individual\n\nThis preserves relationships while still addressing real problems.",
+      "estimatedMinutes": 3,
+      "difficulty": "intermediate",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 4
+    },
+    {
+      "id": "eaff92ab-d693-4adf-8b3c-860f697ac402",
+      "name": "What's the Bigger Goal?",
+      "description": "Reframe disputes by connecting both sides to shared purpose",
+      "instructions": "When disagreements stall:\n\n1. Pause the debate\n2. Ask: \"What's the bigger goal we both want here?\"\n3. Name the shared purpose explicitly\n4. Reframe the disagreement as \"How do we best achieve this together?\"\n\nThis shifts from opposing positions to collaborative problem-solving.",
+      "estimatedMinutes": 3,
+      "difficulty": "beginner",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 5
+    },
+    {
+      "id": "6cbac2cc-6bee-465e-abb3-8a8f66dc3882",
+      "name": "Assumption Auction",
+      "description": "Turn conflict into a quick market for testing assumptions",
+      "instructions": "When debate stalls or heat rises (2-4 minutes):\n\n1. LIST (30s): Each person states one assumption driving their view\n2. PRICE (60s): Score each assumption 1-5 on:\n   - Time (how long to test)\n   - Effort (people/tools needed)\n   - Risk (blast radius if wrong)\n   Total = Time + Effort + Risk (3-15)\n3. FUND (30s): Pick the lowest total score\n4. TEST (within 24-48h): Define the smallest experiment and owner\n5. SETTLE (15s): Schedule the result readout\n\nThis names what's driving emotions and lowers defensiveness.",
+      "estimatedMinutes": 4,
+      "difficulty": "intermediate",
+      "xpReward": 20,
+      "isActive": true,
+      "order": 6
+    },
+    {
+      "id": "e321dfe9-82bc-4527-acba-f35ad4485a3f",
+      "name": "The 5-Minute Check-In",
+      "description": "Start meetings with a simple human question",
+      "instructions": "Start meetings with genuine connection:\n\n1. Open with a simple question: \"How's everyone doing today?\"\n2. Give space for brief, honest answers\n3. Acknowledge what you hear before moving to business\n4. Let this become a regular ritual\n\nSmall rituals signal care and build the foundation for productive collaboration.",
+      "estimatedMinutes": 5,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 1
+    },
+    {
+      "id": "af57fd8f-e25e-44cb-ae96-64d4908cfc72",
+      "name": "Public Praise, Private Critique",
+      "description": "Recognize effort openly, give corrective feedback privately",
+      "instructions": "Follow this relationship-protecting rule:\n\n1. Recognize effort and wins in front of others\n2. Be specific about what you're praising\n3. Give corrective feedback one-on-one, privately\n4. Never criticize someone in front of their peers\n\nThis protects dignity and builds loyalty. It's a no-brainer in relationship management.",
+      "estimatedMinutes": 3,
+      "difficulty": "beginner",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 2
+    },
+    {
+      "id": "2c790add-32cc-4868-9581-427273104faf",
+      "name": "The Relationship Bank Account",
+      "description": "Be intentional about making deposits of trust",
+      "instructions": "Stephen Covey's metaphor - every interaction is a deposit or withdrawal:\n\n1. Notice when you make a \"deposit\" (appreciation, follow-through, support)\n2. Notice when you make a \"withdrawal\" (criticism, missed commitment, dismissiveness)\n3. Be intentional about making regular deposits\n4. Balance your account before making necessary withdrawals\n\nHealthy relationships need a positive balance.",
+      "estimatedMinutes": 5,
+      "difficulty": "beginner",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 3
+    },
+    {
+      "id": "128c0b18-8cce-4426-82bf-8aca01cb79a1",
+      "name": "Mentorship Moments",
+      "description": "Use everyday interactions to coach and develop others",
+      "instructions": "Turn ordinary moments into development opportunities:\n\n1. Notice when someone faces a challenge or decision\n2. Ask questions rather than giving answers: \"What options are you considering?\"\n3. Share a relevant experience briefly\n4. Let a hallway chat become as developmental as a formal review\n\nMentorship doesn't require scheduled meetings - it happens in moments.",
+      "estimatedMinutes": 5,
+      "difficulty": "beginner",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 4
+    },
+    {
+      "id": "64230a29-17f3-4984-8340-d9ca630584e8",
+      "name": "The Ripple Rule",
+      "description": "Before you speak, ask how your words will ripple out",
+      "instructions": "Before you speak, especially when frustrated:\n\n1. Pause and ask: \"How will this ripple out?\"\n2. Consider who else might hear or be affected\n3. Think about tone as much as content\n4. Adjust your words to create the ripple you intend\n\nRelationship management is often about tone more than content.",
+      "estimatedMinutes": 2,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 5
+    },
+    {
+      "id": "85889c19-581f-490f-a076-7ad6fd5edc90",
+      "name": "The Micro-Bridge",
+      "description": "A tiny ritual that nurtures trust at handoffs and across teams",
+      "instructions": "After any touchpoint, take 90 seconds:\n\n1. APPRECIATE: Name one specific thing they did or are carrying\n2. ALIGN: State the shared goal and the next checkpoint\n3. ASSIST: Offer one small, concrete help you'll do\n\nThis turns emotion into action - warmth (appreciation) plus competence (clear next step + help).",
+      "estimatedMinutes": 2,
+      "difficulty": "beginner",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 6
+    },
+    {
+      "id": "d6df9de7-1ebf-4162-a81e-89cc7a10bcdc",
+      "name": "The 4-Hour Repair",
+      "description": "When a moment lands badly, close the gap within four hours",
+      "instructions": "When you realize something landed badly, send a three-line message within 4 hours:\n\n1. Acknowledge impact: \"My comment cut you off in stand-up.\"\n2. State intent plainly: \"I was rushing the agenda and missed your point.\"\n3. Offer a next step: \"Can we take 10 minutes at 4 p.m. to fold your view into the plan?\"\n\nFast, specific repair protects dignity, restores alignment, and stops small leaks from becoming relationship cracks.",
+      "estimatedMinutes": 2,
+      "difficulty": "intermediate",
+      "xpReward": 20,
+      "isActive": true,
+      "order": 7
+    },
+    {
+      "id": "6175cb31-bf3a-48fb-86d8-9e9e48308965",
+      "name": "Emotional Reframing",
+      "description": "Ask what problem your emotion is pointing you to solve",
+      "instructions": "When frustration or strong emotion hits:\n\n1. Pause and notice the emotion\n2. Ask: \"What problem is this emotion pointing me to solve?\"\n3. Reframe the frustration as useful data\n4. Direct the energy toward solving that problem\n\nEmotions often contain creative intelligence waiting to be unlocked.",
+      "estimatedMinutes": 3,
+      "difficulty": "beginner",
+      "xpReward": 10,
+      "isActive": true,
+      "order": 1
+    },
+    {
+      "id": "ae522366-6c83-4c6d-9adb-05360aa20e23",
+      "name": "Constraint Creativity",
+      "description": "Set limits to paradoxically free your creativity",
+      "instructions": "Apply creative constraints:\n\n1. Set a limit: \"Solve this in 5 minutes\" or \"Use only $100\" or \"With no new tools\"\n2. Work within the constraint completely\n3. Notice how the limitation forces new thinking\n4. Use constraints regularly to break out of habitual solutions\n\nConstraints paradoxically free creativity by eliminating the paralysis of infinite options.",
+      "estimatedMinutes": 5,
+      "difficulty": "intermediate",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 2
+    },
+    {
+      "id": "5f9e3811-453a-434c-bf6d-ed6d379d0c94",
+      "name": "Emotion to Question",
+      "description": "Transform your current feeling into a creative brief",
+      "instructions": "A quick transmutation ritual:\n\n1. Notice what you're feeling right now\n2. Identify the core of that emotion\n3. Transform it into a \"How might we...?\" question\n4. Let this become your creative brief\n\nThis channels emotional data into focused creative direction.",
+      "estimatedMinutes": 3,
+      "difficulty": "beginner",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 3
+    },
+    {
+      "id": "511d4a86-8c60-482d-a1c8-9b777d5898b3",
+      "name": "Recharge Rituals",
+      "description": "Schedule downtime to let your default mode network work",
+      "instructions": "Build creative recovery into your schedule:\n\n1. Schedule deliberate downtime: walks, naps, mindful breaks\n2. Let your mind wander without input\n3. Allow the default mode network to make connections\n4. Capture insights that emerge during rest\n\nThe brain does creative work when you're not actively thinking. Give it space.",
+      "estimatedMinutes": 15,
+      "difficulty": "beginner",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 4
+    },
+    {
+      "id": "4ea7c6d0-cecc-4dbe-b3b2-7491f6a6b5f6",
+      "name": "SCAMPER Method",
+      "description": "Systematically explore your idea using seven lenses",
+      "instructions": "Apply the SCAMPER framework to any challenge:\n\nS - Substitute: What can I swap out?\nC - Combine: What can I merge together?\nA - Adapt: What can I adjust or borrow?\nM - Modify: What can I change in size, shape, or form?\nP - Put to another use: How else could this be used?\nE - Eliminate: What can I remove?\nR - Reverse: What if I did the opposite?\n\nRun through each lens to generate fresh options.",
+      "estimatedMinutes": 10,
+      "difficulty": "intermediate",
+      "xpReward": 20,
+      "isActive": true,
+      "order": 5
+    },
+    {
+      "id": "dbc7b993-0667-4ee0-aec8-6280093bfe7c",
+      "name": "Paradox Flip",
+      "description": "Turn emotional contradictions into original ideas",
+      "instructions": "Take 90 seconds to flip a paradox:\n\n1. Name the primary emotion in the room\n2. Name its opposite\n3. Fill in: \"Give me [Primary] that feels [Opposite].\"\n   Example: \"Give me urgency that feels calm.\"\n4. Sketch one micro-concept that honors both\n5. Choose a tiny test you can run today\n\nEQ notices the feeling. Creativity reframes the tension into a design brief. Holding both poles often yields fresh, practical solutions.",
+      "estimatedMinutes": 2,
+      "difficulty": "intermediate",
+      "xpReward": 15,
+      "isActive": true,
+      "order": 6
+    }
+  ],
+  "practiceSkills": [
+    {
+      "id": "123d9e21-3c15-42b9-9538-1989f13f01dc",
+      "practiceId": "3cced107-5d52-4bc8-bf83-28786f02dbbd",
+      "skillId": "ea8c148a-46a6-49b8-bfd3-6a4359e05e32"
+    },
+    {
+      "id": "f6867424-714d-4344-bedf-fc3f99d314c3",
+      "practiceId": "da4cfec6-416e-42eb-b7e4-081a1a618908",
+      "skillId": "ea8c148a-46a6-49b8-bfd3-6a4359e05e32"
+    },
+    {
+      "id": "46fc9039-652d-4789-a910-7b166ebfca7b",
+      "practiceId": "011ca5e6-8847-4222-93ba-035c3392cfb2",
+      "skillId": "ea8c148a-46a6-49b8-bfd3-6a4359e05e32"
+    },
+    {
+      "id": "642608f6-4811-4518-8ae3-ffaf9812479d",
+      "practiceId": "1b9bf8b7-be42-485a-95d8-d5895e7efa1a",
+      "skillId": "b8ba6cea-dc72-492e-835c-a8c0d9cf38dd"
+    },
+    {
+      "id": "a219ec0a-75bc-4d4f-8d7f-ca3d249d2ffb",
+      "practiceId": "217400ad-0266-4d01-bd3d-5eaf7bc266d7",
+      "skillId": "b8ba6cea-dc72-492e-835c-a8c0d9cf38dd"
+    },
+    {
+      "id": "3561d49d-dd7d-43a0-88c9-b073db387b56",
+      "practiceId": "11ee755b-c37c-43fe-b19c-dc57501fcc4e",
+      "skillId": "b8ba6cea-dc72-492e-835c-a8c0d9cf38dd"
+    },
+    {
+      "id": "ee151acd-8d1c-47e3-be34-1f7b8a8bc798",
+      "practiceId": "7aa1e4a9-4ac2-470b-9aff-7b1156b57a7e",
+      "skillId": "c7e92561-4ea2-4321-afa9-e194a018cd80"
+    },
+    {
+      "id": "d85cc21c-4ec5-4e32-8606-8df3f126334e",
+      "practiceId": "eef11b95-bb2d-4b69-a8ff-8be02531a03e",
+      "skillId": "c7e92561-4ea2-4321-afa9-e194a018cd80"
+    },
+    {
+      "id": "eb222b14-0f3e-49e5-86f0-c7d47ef2c93f",
+      "practiceId": "70268487-da92-4c88-a974-f3d60c65b951",
+      "skillId": "c7e92561-4ea2-4321-afa9-e194a018cd80"
+    },
+    {
+      "id": "df25acc4-0e77-44df-9237-d23fa71a42e5",
+      "practiceId": "9f36dd46-827f-41ec-a5c7-89ca1465212e",
+      "skillId": "c7e92561-4ea2-4321-afa9-e194a018cd80"
+    },
+    {
+      "id": "95607ac5-c1ca-4437-9013-492c918b1eef",
+      "practiceId": "c1cfc9f7-9c71-4765-a3c0-6167d9b72067",
+      "skillId": "c7e92561-4ea2-4321-afa9-e194a018cd80"
+    },
+    {
+      "id": "4f1af618-91cd-45ab-b5cb-67ba2428dbde",
+      "practiceId": "fe7a1963-d440-495b-94a5-a77b35d47079",
+      "skillId": "6711e620-d5fe-477d-855f-dc6dddcf4a68"
+    },
+    {
+      "id": "cd84188e-893a-4463-9d23-e94b430fdb09",
+      "practiceId": "9a0dd287-14b3-4642-9a03-30111fcc477a",
+      "skillId": "6711e620-d5fe-477d-855f-dc6dddcf4a68"
+    },
+    {
+      "id": "2dd85ab2-a6cb-4ace-b332-5b1ae5b6e1bc",
+      "practiceId": "73ba8164-e01a-4133-b52c-880f260f74ec",
+      "skillId": "6711e620-d5fe-477d-855f-dc6dddcf4a68"
+    },
+    {
+      "id": "0d0c997c-2c48-473f-b96e-29bf7ebbe2e3",
+      "practiceId": "3251d898-dd28-43dc-b7b2-4999b3b91ef4",
+      "skillId": "6711e620-d5fe-477d-855f-dc6dddcf4a68"
+    },
+    {
+      "id": "1c81dc4e-e72c-4e71-9915-446bf23e906b",
+      "practiceId": "57fb82da-0bc9-4676-9927-8ed4a593cfb8",
+      "skillId": "6711e620-d5fe-477d-855f-dc6dddcf4a68"
+    },
+    {
+      "id": "b0b709cf-99ff-4322-b29d-e01b7942542e",
+      "practiceId": "5676daca-1664-43d2-a525-df49a63f663a",
+      "skillId": "6711e620-d5fe-477d-855f-dc6dddcf4a68"
+    },
+    {
+      "id": "c9c9b88f-5dbb-4eb4-8d50-b27ff00bf183",
+      "practiceId": "fb367539-ce67-4ca2-8d50-400bdf7d5019",
+      "skillId": "6711e620-d5fe-477d-855f-dc6dddcf4a68"
+    },
+    {
+      "id": "205f14ac-1997-43f3-b704-88352b20c83f",
+      "practiceId": "c7d399c2-a44d-4108-928c-d142d06b2c89",
+      "skillId": "c7e92561-4ea2-4321-afa9-e194a018cd80"
+    },
+    {
+      "id": "867490bd-9562-4492-8623-2138f984a90d",
+      "practiceId": "14e6b899-7a0a-46a5-9174-a4a4ada8fcfc",
+      "skillId": "c7e92561-4ea2-4321-afa9-e194a018cd80"
+    },
+    {
+      "id": "b3b59fcb-7b69-40e5-ba36-679fbbee4b54",
+      "practiceId": "89505c21-ff2c-41df-b643-5a3db40627b5",
+      "skillId": "c7e92561-4ea2-4321-afa9-e194a018cd80"
+    },
+    {
+      "id": "74487987-cf2c-4b4e-b3c2-cc2828a8212a",
+      "practiceId": "619c2124-bca2-4732-b4c2-150808640214",
+      "skillId": "c7e92561-4ea2-4321-afa9-e194a018cd80"
+    },
+    {
+      "id": "9b818c0f-e91c-449b-be2d-68aa5915a06f",
+      "practiceId": "44cd99aa-af86-4d36-a01e-4ec0e6c059e4",
+      "skillId": "c7e92561-4ea2-4321-afa9-e194a018cd80"
+    },
+    {
+      "id": "7fe9462d-51b9-4b3c-ba47-d18bde4832a3",
+      "practiceId": "0d27f68e-99ad-4167-9039-7c7b186d369a",
+      "skillId": "c7e92561-4ea2-4321-afa9-e194a018cd80"
+    },
+    {
+      "id": "a36df463-a618-4045-8b71-7b7d1321fa37",
+      "practiceId": "7e60fb28-0d63-473d-8c6f-629f9b3a9c53",
+      "skillId": "2acea74e-ffe2-49e6-b4dc-7118d21e13a0"
+    },
+    {
+      "id": "634bbcbf-774a-4e68-94e5-329fb66ed7a2",
+      "practiceId": "1fcb2e7b-773c-4fe1-aed4-a2dd9636bdf2",
+      "skillId": "2acea74e-ffe2-49e6-b4dc-7118d21e13a0"
+    },
+    {
+      "id": "ff3b3a71-985d-4e1b-b4e6-c77b187893ec",
+      "practiceId": "2d6d4a00-a6f1-4cd5-8a5e-e1c0dda5c828",
+      "skillId": "2acea74e-ffe2-49e6-b4dc-7118d21e13a0"
+    },
+    {
+      "id": "c5657eca-7ee3-465e-92bc-e72bdf5882e3",
+      "practiceId": "fe17cc9f-b313-4817-ab58-c29e18ab2b22",
+      "skillId": "2acea74e-ffe2-49e6-b4dc-7118d21e13a0"
+    },
+    {
+      "id": "1b0b3ebc-0bca-48a5-8d8a-0de23f3f9f4a",
+      "practiceId": "7ce51f0d-d972-49e1-a742-c403df3e57b0",
+      "skillId": "2acea74e-ffe2-49e6-b4dc-7118d21e13a0"
+    },
+    {
+      "id": "3a791e82-494e-49d4-99b8-f4da9f5ca9cc",
+      "practiceId": "56522117-6a87-461b-9bed-42c44cd24b34",
+      "skillId": "2acea74e-ffe2-49e6-b4dc-7118d21e13a0"
+    },
+    {
+      "id": "97136899-c478-4237-a86e-ac9cb70f80b5",
+      "practiceId": "d036dab6-d21d-455e-917c-fe86d1574cc2",
+      "skillId": "2acea74e-ffe2-49e6-b4dc-7118d21e13a0"
+    },
+    {
+      "id": "129d2e9b-7bd2-41ee-874e-2eeb460ebefe",
+      "practiceId": "b83b7163-e13b-44cb-a10e-df39e60c4292",
+      "skillId": "22ae384b-c635-4fcb-957f-ec778f4207cd"
+    },
+    {
+      "id": "392f5513-4b84-43fc-aaf5-f4afb2146720",
+      "practiceId": "147bf164-006f-40e6-81c1-2110e4915415",
+      "skillId": "22ae384b-c635-4fcb-957f-ec778f4207cd"
+    },
+    {
+      "id": "0eca733a-2467-416f-9794-ce311c0898dd",
+      "practiceId": "c9a8690b-15b1-46bd-a555-f99c7e71bed8",
+      "skillId": "22ae384b-c635-4fcb-957f-ec778f4207cd"
+    },
+    {
+      "id": "900b1230-7271-483f-b749-7d8272dbb2a0",
+      "practiceId": "94a81c9f-c69b-49a2-a667-e68014024ceb",
+      "skillId": "22ae384b-c635-4fcb-957f-ec778f4207cd"
+    },
+    {
+      "id": "43336ea3-ba95-47a0-820b-47fa7c84d376",
+      "practiceId": "4a6d0115-db85-4efb-9309-777128cc9ac6",
+      "skillId": "22ae384b-c635-4fcb-957f-ec778f4207cd"
+    },
+    {
+      "id": "f720dc87-855c-4cf1-96cc-3bf9f808539c",
+      "practiceId": "9f5712bd-8d83-4fa2-b7bd-a462bb04ee96",
+      "skillId": "22ae384b-c635-4fcb-957f-ec778f4207cd"
+    },
+    {
+      "id": "b8e77fe7-8fcf-42b1-96ba-3e671e24d260",
+      "practiceId": "0ee7bd96-3508-4e7b-8553-375f11e1a7a6",
+      "skillId": "fd3fbc3e-3b99-41ff-9a81-0f40535fb722"
+    },
+    {
+      "id": "855a58c3-382b-4b45-be5b-bc6e0e8d2de2",
+      "practiceId": "8dec3d81-0f0c-456b-b7ad-97b9977a7b0a",
+      "skillId": "fd3fbc3e-3b99-41ff-9a81-0f40535fb722"
+    },
+    {
+      "id": "91fceaa2-6281-428c-9c28-f674b6cd404f",
+      "practiceId": "d16a560d-e3e6-4b5b-a166-ab00477ed162",
+      "skillId": "fd3fbc3e-3b99-41ff-9a81-0f40535fb722"
+    },
+    {
+      "id": "23097fdd-16aa-4b84-8f9c-55c9c7cc80ca",
+      "practiceId": "1dac8211-90a6-4a25-a91d-2fde40d9d790",
+      "skillId": "fd3fbc3e-3b99-41ff-9a81-0f40535fb722"
+    },
+    {
+      "id": "a503accc-3970-4a3f-bce2-8ba8dd8e696b",
+      "practiceId": "5d8af4ec-460c-4649-9b72-a95a934a0adb",
+      "skillId": "fd3fbc3e-3b99-41ff-9a81-0f40535fb722"
+    },
+    {
+      "id": "26fd283d-7278-403a-90e3-3021f55b3d4d",
+      "practiceId": "e2adcf28-b71f-4440-bbd7-281c203520e4",
+      "skillId": "fd3fbc3e-3b99-41ff-9a81-0f40535fb722"
+    },
+    {
+      "id": "1b4652a8-0557-4122-8ce9-af1a162cd8f1",
+      "practiceId": "9bd16d87-4f46-4f65-b21e-ff1a2b8da2e6",
+      "skillId": "fd3fbc3e-3b99-41ff-9a81-0f40535fb722"
+    },
+    {
+      "id": "5a424d40-69e7-4fdd-9100-42c700703505",
+      "practiceId": "0c3c802f-49bf-4a35-baf3-5b01e6fea9d3",
+      "skillId": "12685d24-2d9c-45ce-a3f7-65deea17a04b"
+    },
+    {
+      "id": "cef544ce-0353-4de6-98a3-058b818cdf43",
+      "practiceId": "15049fe3-9d7d-4fa7-a737-def60d44b2e8",
+      "skillId": "12685d24-2d9c-45ce-a3f7-65deea17a04b"
+    },
+    {
+      "id": "8fab5415-72f8-4be8-bd3b-18dad262aef7",
+      "practiceId": "20bde6eb-e6fc-4bfa-b364-75e2cbdba192",
+      "skillId": "12685d24-2d9c-45ce-a3f7-65deea17a04b"
+    },
+    {
+      "id": "75d0b2d7-250d-4263-a8cb-92a5bdd9a341",
+      "practiceId": "a9528d10-e161-4020-ab94-c8de6854bb22",
+      "skillId": "12685d24-2d9c-45ce-a3f7-65deea17a04b"
+    },
+    {
+      "id": "bc8a1f41-4f61-485c-aa6e-ce8f5c6d459b",
+      "practiceId": "2229a9fa-7833-43f7-8032-f064bb48a72c",
+      "skillId": "12685d24-2d9c-45ce-a3f7-65deea17a04b"
+    },
+    {
+      "id": "c8fb75b6-2736-4a50-b3b5-aa06c7fae17b",
+      "practiceId": "ef0be006-b3f7-42e4-8a30-eda70e54b720",
+      "skillId": "12685d24-2d9c-45ce-a3f7-65deea17a04b"
+    },
+    {
+      "id": "cdd7f276-e8d0-4169-addb-fd31d5d0511d",
+      "practiceId": "2da5160c-615a-4789-b6e0-fbbf0d860aad",
+      "skillId": "12685d24-2d9c-45ce-a3f7-65deea17a04b"
+    },
+    {
+      "id": "26fc3411-48ee-4899-885c-985252c75b45",
+      "practiceId": "be724691-0b6f-4379-a5c9-74a2021e61e5",
+      "skillId": "8bc480da-e216-4806-90f8-be1b2c8231b9"
+    },
+    {
+      "id": "3ae42125-8a33-47dc-90fb-a8f06da38d42",
+      "practiceId": "145d2bb9-514a-4d22-af2c-fea5d23222af",
+      "skillId": "8bc480da-e216-4806-90f8-be1b2c8231b9"
+    },
+    {
+      "id": "2788b114-bdb7-4c56-970f-52eb00172ba6",
+      "practiceId": "30a9ffb6-eb8f-4396-8341-79e1552cae65",
+      "skillId": "8bc480da-e216-4806-90f8-be1b2c8231b9"
+    },
+    {
+      "id": "a9ddf4fd-142e-472a-89ba-9a845a5f8875",
+      "practiceId": "781c700c-00c2-45be-82fe-dcfd7767e9e5",
+      "skillId": "8bc480da-e216-4806-90f8-be1b2c8231b9"
+    },
+    {
+      "id": "7aa67bba-bc3a-4cbe-b486-569773393806",
+      "practiceId": "968af191-d23e-4ccd-832c-173b231b146b",
+      "skillId": "8bc480da-e216-4806-90f8-be1b2c8231b9"
+    },
+    {
+      "id": "ccb74b7d-51d4-4505-891d-9989b00dc61b",
+      "practiceId": "0a3e4c87-51f2-4035-9a61-c100fcd5e02c",
+      "skillId": "8bc480da-e216-4806-90f8-be1b2c8231b9"
+    },
+    {
+      "id": "bd0f181f-a470-46a9-95d6-519414131952",
+      "practiceId": "1c359d81-992e-401b-aca1-9bd0019d8484",
+      "skillId": "8bc480da-e216-4806-90f8-be1b2c8231b9"
+    },
+    {
+      "id": "70b37e9f-8eb4-4531-ab9a-4e11b580ceac",
+      "practiceId": "2007d676-0920-4f37-9e66-040a15a29211",
+      "skillId": "72de4e33-c3ea-4e37-8fae-e8db12d7c34f"
+    },
+    {
+      "id": "9e362dcd-5393-439b-b164-0e27a29f924a",
+      "practiceId": "8194315a-cc7a-4724-9c1f-eb858abb5f38",
+      "skillId": "72de4e33-c3ea-4e37-8fae-e8db12d7c34f"
+    },
+    {
+      "id": "3851910c-2378-4d6d-a7c5-e144a7962206",
+      "practiceId": "a53f2346-b50e-4efb-ab73-23f50f9255d2",
+      "skillId": "72de4e33-c3ea-4e37-8fae-e8db12d7c34f"
+    },
+    {
+      "id": "f15d69c9-2db7-475b-b590-58291203ec4e",
+      "practiceId": "3e0a997d-6304-49b8-a103-bcf9f0d83bdf",
+      "skillId": "72de4e33-c3ea-4e37-8fae-e8db12d7c34f"
+    },
+    {
+      "id": "c91f4fc0-fce6-461a-b2aa-08123b48dd1c",
+      "practiceId": "a0d55793-e394-49ab-b824-9c434f0942bd",
+      "skillId": "72de4e33-c3ea-4e37-8fae-e8db12d7c34f"
+    },
+    {
+      "id": "83b7dbba-d422-4516-83ea-f2e7cca5a839",
+      "practiceId": "1ff21df9-84f6-48d0-aab4-c421375f1a27",
+      "skillId": "72de4e33-c3ea-4e37-8fae-e8db12d7c34f"
+    },
+    {
+      "id": "f704830e-bae5-495c-abc3-ed7166b836f8",
+      "practiceId": "e0800fa1-da16-4e2d-a8c8-e32589e8f990",
+      "skillId": "72de4e33-c3ea-4e37-8fae-e8db12d7c34f"
+    },
+    {
+      "id": "c2d099d8-913b-4d0b-b9be-c1ddc8bcf5d3",
+      "practiceId": "3d850721-5b90-4595-b402-99dddcee3ff7",
+      "skillId": "22eb6285-551d-4da4-8842-61ce1795ca56"
+    },
+    {
+      "id": "9484d908-7e0c-4535-87c2-f08703d05061",
+      "practiceId": "4b16c82b-c749-4548-b5f5-a9b422da72b2",
+      "skillId": "22eb6285-551d-4da4-8842-61ce1795ca56"
+    },
+    {
+      "id": "1d8f0f6f-b7a4-48dc-b737-0560f800b53e",
+      "practiceId": "f6665b63-d184-4d9f-9205-0783fa0f8736",
+      "skillId": "22eb6285-551d-4da4-8842-61ce1795ca56"
+    },
+    {
+      "id": "fa8ea75c-fc74-4e11-b5b3-b08214108f6e",
+      "practiceId": "3413e87d-8931-4952-b2c7-83c459e35ecf",
+      "skillId": "22eb6285-551d-4da4-8842-61ce1795ca56"
+    },
+    {
+      "id": "d0077272-7beb-477d-8992-ccfc8d3293a2",
+      "practiceId": "52aa439e-5164-4c5f-b724-2bf70765490c",
+      "skillId": "22eb6285-551d-4da4-8842-61ce1795ca56"
+    },
+    {
+      "id": "0106fcdd-9d77-4161-8202-9b0910712fcd",
+      "practiceId": "8d32e4e1-5794-4bcf-a379-eae03ab3c39f",
+      "skillId": "22eb6285-551d-4da4-8842-61ce1795ca56"
+    },
+    {
+      "id": "053a80b6-a609-4085-a038-b076cff84add",
+      "practiceId": "f01340c7-6c3e-4469-81f7-2f36aeff3da1",
+      "skillId": "22eb6285-551d-4da4-8842-61ce1795ca56"
+    },
+    {
+      "id": "6d950a62-65a7-4724-93cf-afaa98a9bb2a",
+      "practiceId": "903b2083-f359-4a56-8f93-c6f6de0ffde2",
+      "skillId": "05c4088c-fedf-429e-a6c1-ba83924d7f02"
+    },
+    {
+      "id": "b7f2dea2-e5ee-46da-a79d-f77ceffc1f62",
+      "practiceId": "7e9184fd-a35b-42b9-8856-6173e8343538",
+      "skillId": "05c4088c-fedf-429e-a6c1-ba83924d7f02"
+    },
+    {
+      "id": "13437a4d-3f76-44db-b434-450ef088e05e",
+      "practiceId": "5e633f6b-ca59-4b04-8f9b-4fd250c58d1a",
+      "skillId": "05c4088c-fedf-429e-a6c1-ba83924d7f02"
+    },
+    {
+      "id": "53ec861d-040f-4dc3-aeab-a9a9caa2dc78",
+      "practiceId": "352317e5-54f0-4eb7-8cf1-2f64fad1d082",
+      "skillId": "05c4088c-fedf-429e-a6c1-ba83924d7f02"
+    },
+    {
+      "id": "2dcde50b-a39a-490f-a1e4-740f620bb670",
+      "practiceId": "fef84d2a-9eec-4822-a371-7d1e99e34588",
+      "skillId": "05c4088c-fedf-429e-a6c1-ba83924d7f02"
+    },
+    {
+      "id": "2a8f7284-d5a3-4398-a76c-03fd6a7fd579",
+      "practiceId": "5e5af981-dfb6-411a-a0b8-10e6d9201c5b",
+      "skillId": "05c4088c-fedf-429e-a6c1-ba83924d7f02"
+    },
+    {
+      "id": "135f383f-e0b8-4b5b-9e01-9805591bed18",
+      "practiceId": "9c559e82-0cbf-478e-aa50-4369a95ba3b4",
+      "skillId": "beb6aab5-3d7e-4bfc-8c87-1d3ec4740610"
+    },
+    {
+      "id": "5c0b1b8f-dce4-4c1d-8db1-8d387cda55fe",
+      "practiceId": "65298f91-8e01-4b42-94e2-9560acc5e80d",
+      "skillId": "beb6aab5-3d7e-4bfc-8c87-1d3ec4740610"
+    },
+    {
+      "id": "8575fa12-f8ad-463e-89e0-32070cb500fa",
+      "practiceId": "749d9d48-034e-4ab1-a6c2-9ee80ee08be4",
+      "skillId": "beb6aab5-3d7e-4bfc-8c87-1d3ec4740610"
+    },
+    {
+      "id": "9fac2201-07f4-4459-a67b-f7de068ef18c",
+      "practiceId": "33a56de9-25ce-41c5-b7c0-a211b439a396",
+      "skillId": "beb6aab5-3d7e-4bfc-8c87-1d3ec4740610"
+    },
+    {
+      "id": "776e9f81-13a8-4274-a81a-a1acc22f5e8b",
+      "practiceId": "eaff92ab-d693-4adf-8b3c-860f697ac402",
+      "skillId": "beb6aab5-3d7e-4bfc-8c87-1d3ec4740610"
+    },
+    {
+      "id": "ed520473-648e-48a2-9694-2ea9ff44d50d",
+      "practiceId": "6cbac2cc-6bee-465e-abb3-8a8f66dc3882",
+      "skillId": "beb6aab5-3d7e-4bfc-8c87-1d3ec4740610"
+    },
+    {
+      "id": "93d281fc-b5cf-4022-a36b-c6fd958f5afb",
+      "practiceId": "e321dfe9-82bc-4527-acba-f35ad4485a3f",
+      "skillId": "a986d56c-aadb-4b39-ad56-add669a6f83b"
+    },
+    {
+      "id": "612ca046-627c-48c8-be49-50bb44a6bff6",
+      "practiceId": "af57fd8f-e25e-44cb-ae96-64d4908cfc72",
+      "skillId": "a986d56c-aadb-4b39-ad56-add669a6f83b"
+    },
+    {
+      "id": "a4142ebf-5b6d-4a4d-b635-76fa0c48a0e4",
+      "practiceId": "2c790add-32cc-4868-9581-427273104faf",
+      "skillId": "a986d56c-aadb-4b39-ad56-add669a6f83b"
+    },
+    {
+      "id": "a4e4105b-e500-4b9a-a660-ecc5cf3985b3",
+      "practiceId": "128c0b18-8cce-4426-82bf-8aca01cb79a1",
+      "skillId": "a986d56c-aadb-4b39-ad56-add669a6f83b"
+    },
+    {
+      "id": "ee0faa0e-ac12-43d5-be6b-7de79b233f21",
+      "practiceId": "64230a29-17f3-4984-8340-d9ca630584e8",
+      "skillId": "a986d56c-aadb-4b39-ad56-add669a6f83b"
+    },
+    {
+      "id": "e3896537-d1b8-4291-9aa2-faf76babbb4d",
+      "practiceId": "85889c19-581f-490f-a076-7ad6fd5edc90",
+      "skillId": "a986d56c-aadb-4b39-ad56-add669a6f83b"
+    },
+    {
+      "id": "b0bf7970-aa46-44c2-9af6-66cfb44d792a",
+      "practiceId": "d6df9de7-1ebf-4162-a81e-89cc7a10bcdc",
+      "skillId": "a986d56c-aadb-4b39-ad56-add669a6f83b"
+    },
+    {
+      "id": "7880a3b2-f971-4238-a2d4-c1cdc45c3767",
+      "practiceId": "6175cb31-bf3a-48fb-86d8-9e9e48308965",
+      "skillId": "c70a62b3-b1d0-4590-b625-685a8436f24f"
+    },
+    {
+      "id": "d227fd18-781e-4dfc-a538-c773ff9d323f",
+      "practiceId": "ae522366-6c83-4c6d-9adb-05360aa20e23",
+      "skillId": "c70a62b3-b1d0-4590-b625-685a8436f24f"
+    },
+    {
+      "id": "148034ae-41e2-47cb-bba1-2be231ca2e67",
+      "practiceId": "5f9e3811-453a-434c-bf6d-ed6d379d0c94",
+      "skillId": "c70a62b3-b1d0-4590-b625-685a8436f24f"
+    },
+    {
+      "id": "dc79353f-3d19-4a9a-8034-8ed6195a909b",
+      "practiceId": "511d4a86-8c60-482d-a1c8-9b777d5898b3",
+      "skillId": "c70a62b3-b1d0-4590-b625-685a8436f24f"
+    },
+    {
+      "id": "16e5d264-df84-43da-8b18-b5a148800c93",
+      "practiceId": "4ea7c6d0-cecc-4dbe-b3b2-7491f6a6b5f6",
+      "skillId": "c70a62b3-b1d0-4590-b625-685a8436f24f"
+    },
+    {
+      "id": "a7870cf1-cdf8-43d8-9f1d-6f73fc991b08",
+      "practiceId": "dbc7b993-0667-4ee0-aec8-6280093bfe7c",
+      "skillId": "c70a62b3-b1d0-4590-b625-685a8436f24f"
+    }
+  ],
+  "resources": [
+    {
+      "id": "ade652db-0c38-4bef-b9c7-6b312b6f6049",
+      "skillId": "c70a62b3-b1d0-4590-b625-685a8436f24f",
+      "title": "Creativity Inc. (2014)",
+      "description": "The co-founder and longtime president of Pixar updates and expands upon his 2014 New York Times bestseller on creative leadership, reflecting on the management principles used to build Pixar's singularly successful culture, including all he learned in the past nine years that allowed Pixar to retain its creative culture while continuing to evolve.",
+      "url": "https://www.amazon.in/Creativity-Inc-Ed-Catmull/dp/0593070100",
+      "type": "book",
+      "author": "Ed Catmull",
+      "isActive": true,
+      "order": 0
+    },
+    {
+      "id": "67a853da-0851-4efa-9eb2-5ebdf2668ca9",
+      "skillId": "8bc480da-e216-4806-90f8-be1b2c8231b9",
+      "title": "Grit",
+      "description": "Published 2016",
+      "url": "https://www.amazon.com/s?k=Grit%20Angela%20Duckworth",
+      "type": "book",
+      "author": "Angela Duckworth",
+      "isActive": true,
+      "order": 1
+    },
+    {
+      "id": "b7c1c2b9-47a8-4ebe-b895-bb02f4c36fdc",
+      "skillId": "8bc480da-e216-4806-90f8-be1b2c8231b9",
+      "title": "Mindset",
+      "description": "Published 2006",
+      "url": "https://www.amazon.com/s?k=Mindset%20Carol%20Dweck",
+      "type": "book",
+      "author": "Carol Dweck",
+      "isActive": true,
+      "order": 2
+    },
+    {
+      "id": "8887f8a8-44e3-4d8b-a6f3-fb2c5d95744b",
+      "skillId": "8bc480da-e216-4806-90f8-be1b2c8231b9",
+      "title": "Self-Determination Theory",
+      "description": "Published 1985",
+      "url": "https://www.amazon.com/s?k=Self-Determination%20Theory%20Deci%2C%20E.%20L.%2C%20%26%20Ryan%2C%20R.%20M",
+      "type": "book",
+      "author": "Deci, E. L., & Ryan, R. M",
+      "isActive": true,
+      "order": 3
+    },
+    {
+      "id": "71ae5653-40f7-4ae7-88e2-0dd825b8af85",
+      "skillId": "8bc480da-e216-4806-90f8-be1b2c8231b9",
+      "title": "Grit: The Power of Passion and Perseverance",
+      "description": "Published 2016",
+      "url": "https://www.amazon.com/s?k=Grit%3A%20The%20Power%20of%20Passion%20and%20Perseverance%20Duckworth%2C%20A",
+      "type": "book",
+      "author": "Duckworth, A",
+      "isActive": true,
+      "order": 4
+    },
+    {
+      "id": "38bc819d-6865-4b44-a256-5d555009b423",
+      "skillId": "8bc480da-e216-4806-90f8-be1b2c8231b9",
+      "title": "Working with Emotional Intelligence",
+      "description": "Published 1998",
+      "url": "https://www.amazon.com/s?k=Working%20with%20Emotional%20Intelligence%20Goleman%2C%20D",
+      "type": "book",
+      "author": "Goleman, D",
+      "isActive": true,
+      "order": 5
+    },
+    {
+      "id": "fb605505-7e7a-4ef2-b7d5-243075ea09c4",
+      "skillId": "8bc480da-e216-4806-90f8-be1b2c8231b9",
+      "title": "For the Love of the Game",
+      "description": "Published 1998",
+      "url": "https://www.amazon.com/s?k=For%20the%20Love%20of%20the%20Game%20Jordan%2C%20M",
+      "type": "book",
+      "author": "Jordan, M",
+      "isActive": true,
+      "order": 6
+    },
+    {
+      "id": "2f1e9a8e-7b31-47f5-9be6-54f9f1100048",
+      "skillId": "8bc480da-e216-4806-90f8-be1b2c8231b9",
+      "title": "Michael Jordan: The Life",
+      "description": "Published 2014",
+      "url": "https://www.amazon.com/s?k=Michael%20Jordan%3A%20The%20Life%20Lazenby%2C%20R",
+      "type": "book",
+      "author": "Lazenby, R",
+      "isActive": true,
+      "order": 7
+    },
+    {
+      "id": "d824d200-95a8-4971-b089-2cb4b7853e90",
+      "skillId": "8bc480da-e216-4806-90f8-be1b2c8231b9",
+      "title": "A Theory of Goal Setting and Task Performance",
+      "description": "Published 1990",
+      "url": "https://www.amazon.com/s?k=A%20Theory%20of%20Goal%20Setting%20and%20Task%20Performance%20Locke%2C%20E.%20A.%2C%20%26%20Latham%2C%20G.%20P",
+      "type": "book",
+      "author": "Locke, E. A., & Latham, G. P",
+      "isActive": true,
+      "order": 8
+    },
+    {
+      "id": "e09fcdb7-f244-4b19-b433-8e5aaf9a253c",
+      "skillId": "8bc480da-e216-4806-90f8-be1b2c8231b9",
+      "title": "For the Love of the Game",
+      "description": "Published 1998",
+      "url": "https://www.amazon.com/s?k=For%20the%20Love%20of%20the%20Game%20Michael%20Jordan",
+      "type": "book",
+      "author": "Michael Jordan",
+      "isActive": true,
+      "order": 9
+    },
+    {
+      "id": "0f2e9333-95fc-4e57-ae1d-b9116b4aabe7",
+      "skillId": "8bc480da-e216-4806-90f8-be1b2c8231b9",
+      "title": "Michael Jordan: The Life",
+      "description": "Published 2014",
+      "url": "https://www.amazon.com/s?k=Michael%20Jordan%3A%20The%20Life%20Roland%20Lazenby",
+      "type": "book",
+      "author": "Roland Lazenby",
+      "isActive": true,
+      "order": 10
+    },
+    {
+      "id": "c3bca9ac-a9b4-4c71-b7d0-19fadb8af605",
+      "skillId": "8bc480da-e216-4806-90f8-be1b2c8231b9",
+      "title": "Reflections on drive, injury, and setbacks",
+      "description": "Year: various interviews",
+      "url": "https://www.youtube.com/results?search_query=Reflections%20on%20drive%2C%20injury%2C%20and%20setbacks%20Woods%2C%20T",
+      "type": "video",
+      "author": "Woods, T",
+      "isActive": true,
+      "order": 11
+    },
+    {
+      "id": "72d1cbf1-f623-4b0f-aab6-741bf6ac00c3",
+      "skillId": "beb6aab5-3d7e-4bfc-8c87-1d3ec4740610",
+      "title": "The Fearless Organization",
+      "description": "Published 2019",
+      "url": "https://www.amazon.com/s?k=The%20Fearless%20Organization%20Amy%20Edmondson",
+      "type": "book",
+      "author": "Amy Edmondson",
+      "isActive": true,
+      "order": 12
+    },
+    {
+      "id": "5afe2f11-8e3c-4cc6-a99f-98b5c03c4da7",
+      "skillId": "beb6aab5-3d7e-4bfc-8c87-1d3ec4740610",
+      "title": "Team of Rivals",
+      "description": "Published 2005",
+      "url": "https://www.amazon.com/s?k=Team%20of%20Rivals%20Doris%20Kearns%20Goodwin",
+      "type": "book",
+      "author": "Doris Kearns Goodwin",
+      "isActive": true,
+      "order": 13
+    },
+    {
+      "id": "5e1bf61d-db7f-411d-a8e1-dbd10ee29b72",
+      "skillId": "beb6aab5-3d7e-4bfc-8c87-1d3ec4740610",
+      "title": "Long Walk to Freedom",
+      "description": "Published 1994",
+      "url": "https://www.amazon.com/s?k=Long%20Walk%20to%20Freedom%20Nelson%20Mandela",
+      "type": "book",
+      "author": "Nelson Mandela",
+      "isActive": true,
+      "order": 14
+    },
+    {
+      "id": "904564de-1d6b-4fc5-8ec9-f6cc6de52c17",
+      "skillId": "beb6aab5-3d7e-4bfc-8c87-1d3ec4740610",
+      "title": "Getting to Yes",
+      "description": "Published 1981",
+      "url": "https://www.amazon.com/s?k=Getting%20to%20Yes%20Roger%20Fisher%20%26%20William%20Ury",
+      "type": "book",
+      "author": "Roger Fisher & William Ury",
+      "isActive": true,
+      "order": 15
+    },
+    {
+      "id": "cc440ae5-1202-4eda-8344-6a6df9ec2638",
+      "skillId": "c70a62b3-b1d0-4590-b625-685a8436f24f",
+      "title": "Positivity",
+      "description": "Published 2009",
+      "url": "https://www.amazon.com/s?k=Positivity%20Barbara%20Fredrickson",
+      "type": "book",
+      "author": "Barbara Fredrickson",
+      "isActive": true,
+      "order": 16
+    },
+    {
+      "id": "43f713b1-b4c8-47eb-affa-8b4900aebd0f",
+      "skillId": "c70a62b3-b1d0-4590-b625-685a8436f24f",
+      "title": "Creativity, Inc",
+      "description": "Published 2014",
+      "url": "https://www.amazon.com/s?k=Creativity%2C%20Inc%20Ed%20Catmull",
+      "type": "book",
+      "author": "Ed Catmull",
+      "isActive": true,
+      "order": 17
+    },
+    {
+      "id": "95987f5d-69f6-4495-ac13-a91e558b0219",
+      "skillId": "c70a62b3-b1d0-4590-b625-685a8436f24f",
+      "title": "The Role of Positive Emotions in Positive Psychology",
+      "description": "Published 2001",
+      "url": "https://scholar.google.com/scholar?q=The%20Role%20of%20Positive%20Emotions%20in%20Positive%20Psychology",
+      "type": "article",
+      "author": "Fredrickson, B",
+      "isActive": true,
+      "order": 18
+    },
+    {
+      "id": "2cfb092a-35ba-475a-aeda-332b6cf4d9b1",
+      "skillId": "c70a62b3-b1d0-4590-b625-685a8436f24f",
+      "title": "Stanford Commencement Address",
+      "description": "Published 2005",
+      "url": "https://www.youtube.com/results?search_query=Stanford%20Commencement%20Address%20Jobs%2C%20S",
+      "type": "video",
+      "author": "Jobs, S",
+      "isActive": true,
+      "order": 19
+    },
+    {
+      "id": "66740509-093c-48a9-b995-35d40746543a",
+      "skillId": "c70a62b3-b1d0-4590-b625-685a8436f24f",
+      "title": "Flow",
+      "description": "Published 1990",
+      "url": "https://www.amazon.com/s?k=Flow%20Mihaly%20Csikszentmihalyi",
+      "type": "book",
+      "author": "Mihaly Csikszentmihalyi",
+      "isActive": true,
+      "order": 20
+    },
+    {
+      "id": "1e26c0d6-2c35-4748-b312-6ae175872dae",
+      "skillId": "c70a62b3-b1d0-4590-b625-685a8436f24f",
+      "title": "Steve Jobs",
+      "description": "Published 2011",
+      "url": "https://www.amazon.com/s?k=Steve%20Jobs%20Walter%20Isaacson",
+      "type": "book",
+      "author": "Walter Isaacson",
+      "isActive": true,
+      "order": 21
+    },
+    {
+      "id": "8a376c38-6567-443e-82f7-ad781274397f",
+      "skillId": "22eb6285-551d-4da4-8842-61ce1795ca56",
+      "title": "Trailblazer: The Power of Business as the Greatest Platform for Change",
+      "description": "Published 2019",
+      "url": "https://www.amazon.com/s?k=Trailblazer%3A%20The%20Power%20of%20Business%20as%20the%20Greatest%20Platform%20for%20Change%20Benioff%2C%20M",
+      "type": "book",
+      "author": "Benioff, M",
+      "isActive": true,
+      "order": 22
+    },
+    {
+      "id": "9afaddcd-d8e2-48ee-afbc-a4af98af30c5",
+      "skillId": "22eb6285-551d-4da4-8842-61ce1795ca56",
+      "title": "Dare to Lead",
+      "description": "Published 2018",
+      "url": "https://www.amazon.com/s?k=Dare%20to%20Lead%20Bren%C3%A9%20Brown",
+      "type": "book",
+      "author": "Brené Brown",
+      "isActive": true,
+      "order": 23
+    },
+    {
+      "id": "a3a5598a-6192-4e17-b2b2-c6b9dbf444db",
+      "skillId": "22eb6285-551d-4da4-8842-61ce1795ca56",
+      "title": "Social Intelligence",
+      "description": "Published 2006",
+      "url": "https://www.amazon.com/s?k=Social%20Intelligence%20Daniel%20Goleman",
+      "type": "book",
+      "author": "Daniel Goleman",
+      "isActive": true,
+      "order": 24
+    },
+    {
+      "id": "96c7647e-02af-459e-92a1-faf654847f3b",
+      "skillId": "22eb6285-551d-4da4-8842-61ce1795ca56",
+      "title": "Human empathy through the lens of social neuroscience",
+      "description": "Published 2006",
+      "url": "https://scholar.google.com/scholar?q=Human%20empathy%20through%20the%20lens%20of%20social%20neuroscience",
+      "type": "article",
+      "author": "Decety, J., & Lamm, C",
+      "isActive": true,
+      "order": 25
+    },
+    {
+      "id": "6bab5372-837e-4edf-8f81-17ee39d4d4df",
+      "skillId": "22eb6285-551d-4da4-8842-61ce1795ca56",
+      "title": "Social Intelligence",
+      "description": "Published 2006",
+      "url": "https://www.amazon.com/s?k=Social%20Intelligence%20Goleman%2C%20D",
+      "type": "book",
+      "author": "Goleman, D",
+      "isActive": true,
+      "order": 26
+    },
+    {
+      "id": "a3ab5ed7-3ebc-4d54-8a00-0e9f8a4bd3e6",
+      "skillId": "22eb6285-551d-4da4-8842-61ce1795ca56",
+      "title": "Trailblazer",
+      "description": "Published 2019",
+      "url": "https://www.amazon.com/s?k=Trailblazer%20Marc%20Benioff",
+      "type": "book",
+      "author": "Marc Benioff",
+      "isActive": true,
+      "order": 27
+    },
+    {
+      "id": "d9919ddd-bbf5-4326-b2b4-b0800634ecd6",
+      "skillId": "22eb6285-551d-4da4-8842-61ce1795ca56",
+      "title": "e.g., Andrew Mortons Diana: Her True Story",
+      "description": null,
+      "url": "https://www.amazon.com/s?k=e.g.%2C%20Andrew%20Morton%C2%92s%20Diana%3A%20Her%20True%20Story%20Princess%20Diana%20biographies",
+      "type": "book",
+      "author": "Princess Diana biographies",
+      "isActive": true,
+      "order": 28
+    },
+    {
+      "id": "eb1b426f-64c0-4422-8863-caa3c0995f94",
+      "skillId": "22eb6285-551d-4da4-8842-61ce1795ca56",
+      "title": "CSR & culture reports",
+      "description": "Published 2005",
+      "url": "https://scholar.google.com/scholar?q=CSR%20%26%20culture%20reports",
+      "type": "article",
+      "author": "Salesforce",
+      "isActive": true,
+      "order": 29
+    },
+    {
+      "id": "a0fc6379-a05b-4bf4-a0ce-1c57a8a91505",
+      "skillId": "6711e620-d5fe-477d-855f-dc6dddcf4a68",
+      "title": "The effects of acute exercise on mood, cognition, neurophysiology, and neurochemical pathways",
+      "description": "Published 2017",
+      "url": "https://scholar.google.com/scholar?q=The%20effects%20of%20acute%20exercise%20on%20mood%2C%20cognition%2C%20neurophysiology%2C%20and%20neurochemical%20pathways",
+      "type": "article",
+      "author": "Basso, J. C., & Suzuki, W. A",
+      "isActive": true,
+      "order": 30
+    },
+    {
+      "id": "0be06797-9fcb-4f7e-b43a-87a8837a32b0",
+      "skillId": "6711e620-d5fe-477d-855f-dc6dddcf4a68",
+      "title": "Group dynamics research in sport and exercise: Contemporary themes",
+      "description": "Published 2014",
+      "url": "https://scholar.google.com/scholar?q=Group%20dynamics%20research%20in%20sport%20and%20exercise%3A%20Contemporary%20themes",
+      "type": "article",
+      "author": "Beauchamp, M. R., & Eys, M. A",
+      "isActive": true,
+      "order": 31
+    },
+    {
+      "id": "d4270ead-1cb1-4378-ac85-30f80c91293d",
+      "skillId": "6711e620-d5fe-477d-855f-dc6dddcf4a68",
+      "title": "Effects of exercise training on older patients with major depression",
+      "description": "Published 1999",
+      "url": "https://scholar.google.com/scholar?q=Effects%20of%20exercise%20training%20on%20older%20patients%20with%20major%20depression",
+      "type": "article",
+      "author": "Blumenthal, J. A., et al",
+      "isActive": true,
+      "order": 32
+    },
+    {
+      "id": "f8e0d623-a9fe-4f94-b27a-5202a97ff80d",
+      "skillId": "6711e620-d5fe-477d-855f-dc6dddcf4a68",
+      "title": "Association between physical exercise and mental health in 1.2 million individuals",
+      "description": "Published 2018",
+      "url": "https://scholar.google.com/scholar?q=Association%20between%20physical%20exercise%20and%20mental%20health%20in%201.2%20million%20individuals",
+      "type": "article",
+      "author": "Chekroud, S. R., et al",
+      "isActive": true,
+      "order": 33
+    },
+    {
+      "id": "e7b5ec63-37b2-4d26-9df8-0fa2e92570d6",
+      "skillId": "6711e620-d5fe-477d-855f-dc6dddcf4a68",
+      "title": "Association between physical exercise and mental health in 1.2 million individuals in the USA",
+      "description": "Published 2018",
+      "url": "https://scholar.google.com/scholar?q=Association%20between%20physical%20exercise%20and%20mental%20health%20in%201.2%20million%20individuals%20in%20the%20USA",
+      "type": "article",
+      "author": "Chekroud, S. R., et al",
+      "isActive": true,
+      "order": 34
+    },
+    {
+      "id": "b3b441e9-a2ec-4af8-840e-ae6ee462ac3d",
+      "skillId": "6711e620-d5fe-477d-855f-dc6dddcf4a68",
+      "title": "Exercise training increases size of hippocampus and improves memory",
+      "description": "Published 2011",
+      "url": "https://scholar.google.com/scholar?q=Exercise%20training%20increases%20size%20of%20hippocampus%20and%20improves%20memory",
+      "type": "article",
+      "author": "Erickson, K. I., et al",
+      "isActive": true,
+      "order": 35
+    },
+    {
+      "id": "7c5f12e6-5ba2-4826-afe7-795968bd904a",
+      "skillId": "6711e620-d5fe-477d-855f-dc6dddcf4a68",
+      "title": "Yoga and emotional health: Benefits of practice",
+      "description": "Published 2011",
+      "url": "https://scholar.google.com/scholar?q=Yoga%20and%20emotional%20health%3A%20Benefits%20of%20practice",
+      "type": "article",
+      "author": "Harvard Medical School",
+      "isActive": true,
+      "order": 36
+    },
+    {
+      "id": "ada29a8d-8927-430c-baff-fadf08876c24",
+      "skillId": "6711e620-d5fe-477d-855f-dc6dddcf4a68",
+      "title": "Breaking up prolonged sitting reduces postprandial glucose and insulin responses",
+      "description": "Published 2008",
+      "url": "https://scholar.google.com/scholar?q=Breaking%20up%20prolonged%20sitting%20reduces%20postprandial%20glucose%20and%20insulin%20responses",
+      "type": "article",
+      "author": "Healy, G. N., et al",
+      "isActive": true,
+      "order": 37
+    },
+    {
+      "id": "f8e4e1e5-4431-4cca-b6f1-25402d2306de",
+      "skillId": "6711e620-d5fe-477d-855f-dc6dddcf4a68",
+      "title": "Be smart, exercise your heart",
+      "description": "Published 2008",
+      "url": "https://scholar.google.com/scholar?q=Be%20smart%2C%20exercise%20your%20heart",
+      "type": "article",
+      "author": "Hillman, C. H., Erickson, K. I., & Kramer, A. F",
+      "isActive": true,
+      "order": 38
+    },
+    {
+      "id": "1a51303b-359b-4f5c-8181-06b55a3ad38c",
+      "skillId": "6711e620-d5fe-477d-855f-dc6dddcf4a68",
+      "title": "Be smart, exercise your heart: exercise effects on brain and cognition",
+      "description": "Published 2008",
+      "url": "https://scholar.google.com/scholar?q=Be%20smart%2C%20exercise%20your%20heart%3A%20exercise%20effects%20on%20brain%20and%20cognition",
+      "type": "article",
+      "author": "Hillman, C. H., Erickson, K. I., & Kramer, A. F",
+      "isActive": true,
+      "order": 39
+    },
+    {
+      "id": "4590cc90-1c63-401d-bc27-2a4ce6eaa0e5",
+      "skillId": "6711e620-d5fe-477d-855f-dc6dddcf4a68",
+      "title": "Huberman Lab Podcast: Episodes on movement, stress regulation, and focus",
+      "description": "Published 2021",
+      "url": "https://www.youtube.com/results?search_query=Huberman%20Lab%20Podcast%3A%20Episodes%20on%20movement%2C%20stress%20regulation%2C%20and%20focus%20Huberman%2C%20A",
+      "type": "video",
+      "author": "Huberman, A",
+      "isActive": true,
+      "order": 40
+    },
+    {
+      "id": "64983a56-27e8-4686-bbeb-cb5d6c5ad905",
+      "skillId": "6711e620-d5fe-477d-855f-dc6dddcf4a68",
+      "title": "Spark",
+      "description": "Published 2008",
+      "url": "https://www.amazon.com/s?k=Spark%20John%20Ratey",
+      "type": "book",
+      "author": "John Ratey",
+      "isActive": true,
+      "order": 41
+    },
+    {
+      "id": "b6c6fd83-2f6c-4fe4-8e53-af06785d3c1f",
+      "skillId": "6711e620-d5fe-477d-855f-dc6dddcf4a68",
+      "title": "The Joy of Movement",
+      "description": "Published 2019",
+      "url": "https://www.amazon.com/s?k=The%20Joy%20of%20Movement%20Kelly%20McGonigal",
+      "type": "book",
+      "author": "Kelly McGonigal",
+      "isActive": true,
+      "order": 42
+    },
+    {
+      "id": "92ffc8b2-f067-4e67-be33-8c21c392b09e",
+      "skillId": "6711e620-d5fe-477d-855f-dc6dddcf4a68",
+      "title": "Ageing, fitness and neurocognitive function",
+      "description": "Published 1999",
+      "url": "https://scholar.google.com/scholar?q=Ageing%2C%20fitness%20and%20neurocognitive%20function",
+      "type": "article",
+      "author": "Kramer, A. F., Hahn, S., Cohen, N. J., et al",
+      "isActive": true,
+      "order": 43
+    },
+    {
+      "id": "e50dbbf7-8f3d-4934-b53a-416c150def09",
+      "skillId": "6711e620-d5fe-477d-855f-dc6dddcf4a68",
+      "title": "Spark: The Revolutionary New Science of Exercise and the Brain",
+      "description": "Published 2008",
+      "url": "https://www.amazon.com/s?k=Spark%3A%20The%20Revolutionary%20New%20Science%20of%20Exercise%20and%20the%20Brain%20Ratey%2C%20J.%20J",
+      "type": "book",
+      "author": "Ratey, J. J",
+      "isActive": true,
+      "order": 44
+    },
+    {
+      "id": "2816696d-92c7-4112-9039-832b23d56c22",
+      "skillId": "6711e620-d5fe-477d-855f-dc6dddcf4a68",
+      "title": "Aerobic exercise and neurocognitive performance: a metaanalytic review",
+      "description": "Published 2010",
+      "url": "https://scholar.google.com/scholar?q=Aerobic%20exercise%20and%20neurocognitive%20performance%3A%20a%20metaanalytic%20review",
+      "type": "article",
+      "author": "Smith, P. J., et al",
+      "isActive": true,
+      "order": 45
+    },
+    {
+      "id": "8089937d-77dd-4c4d-b253-f068e951cb04",
+      "skillId": "6711e620-d5fe-477d-855f-dc6dddcf4a68",
+      "title": "Physical activity, exercise, depression and anxiety disorders",
+      "description": "Published 2009",
+      "url": "https://scholar.google.com/scholar?q=Physical%20activity%2C%20exercise%2C%20depression%20and%20anxiety%20disorders",
+      "type": "article",
+      "author": "Ströhle, A",
+      "isActive": true,
+      "order": 46
+    },
+    {
+      "id": "8be36118-4cd5-4ea9-8c82-1e3f12768dd8",
+      "skillId": "6711e620-d5fe-477d-855f-dc6dddcf4a68",
+      "title": "Exercise and the Brain",
+      "description": "Published 2015",
+      "url": "https://www.youtube.com/results?search_query=Exercise%20and%20the%20Brain%20Suzuki%2C%20W",
+      "type": "video",
+      "author": "Suzuki, W",
+      "isActive": true,
+      "order": 47
+    },
+    {
+      "id": "301195b5-c7d6-4d36-b18f-a1229a6d99c3",
+      "skillId": "6711e620-d5fe-477d-855f-dc6dddcf4a68",
+      "title": "Healthy Brain, Happy Life: A Personal Program to Activate Your Brain and Do Everything Better",
+      "description": "Published 2015",
+      "url": "https://www.amazon.com/s?k=Healthy%20Brain%2C%20Happy%20Life%3A%20A%20Personal%20Program%20to%20Activate%20Your%20Brain%20and%20Do%20Everything%20Better%20Suzuki%2C%20W",
+      "type": "book",
+      "author": "Suzuki, W",
+      "isActive": true,
+      "order": 48
+    },
+    {
+      "id": "1a339c61-7b02-4816-9581-eced6e15a103",
+      "skillId": "6711e620-d5fe-477d-855f-dc6dddcf4a68",
+      "title": "The neuroscience of exercise: effects on brain and behavior",
+      "description": "Published 2017",
+      "url": "https://scholar.google.com/scholar?q=The%20neuroscience%20of%20exercise%3A%20effects%20on%20brain%20and%20behavior",
+      "type": "article",
+      "author": "Suzuki, W., & Fitzpatrick, S",
+      "isActive": true,
+      "order": 49
+    },
+    {
+      "id": "15ec84f2-1b47-4e09-957a-22d8f44ae9b5",
+      "skillId": "6711e620-d5fe-477d-855f-dc6dddcf4a68",
+      "title": "Good Anxiety",
+      "description": "Published 2021",
+      "url": "https://www.amazon.com/s?k=Good%20Anxiety%20Wendy%20Suzuki",
+      "type": "book",
+      "author": "Wendy Suzuki",
+      "isActive": true,
+      "order": 50
+    },
+    {
+      "id": "3f897c44-1e08-4c25-8f64-f7f5cd888edf",
+      "skillId": "05c4088c-fedf-429e-a6c1-ba83924d7f02",
+      "title": "Working with Emotional Intelligence",
+      "description": "Published 1998",
+      "url": "https://www.amazon.com/s?k=Working%20with%20Emotional%20Intelligence%20Goleman%2C%20D",
+      "type": "book",
+      "author": "Goleman, D",
+      "isActive": true,
+      "order": 51
+    },
+    {
+      "id": "c16b2a5d-1b1f-45aa-baa6-bd0f8dc416cb",
+      "skillId": "05c4088c-fedf-429e-a6c1-ba83924d7f02",
+      "title": "My Life in Full",
+      "description": "Published 2021",
+      "url": "https://www.amazon.com/s?k=My%20Life%20in%20Full%20Indra%20Nooyi",
+      "type": "book",
+      "author": "Indra Nooyi",
+      "isActive": true,
+      "order": 52
+    },
+    {
+      "id": "1de874a8-4459-4094-a215-94a966f7c5fa",
+      "skillId": "05c4088c-fedf-429e-a6c1-ba83924d7f02",
+      "title": "Nonviolent Communication",
+      "description": "Published 2003",
+      "url": "https://www.amazon.com/s?k=Nonviolent%20Communication%20Marshall%20Rosenberg",
+      "type": "book",
+      "author": "Marshall Rosenberg",
+      "isActive": true,
+      "order": 53
+    },
+    {
+      "id": "8446f496-73ce-4d74-91af-9313a2bfed35",
+      "skillId": "05c4088c-fedf-429e-a6c1-ba83924d7f02",
+      "title": "Silent Messages",
+      "description": "Published 1971",
+      "url": "https://www.amazon.com/s?k=Silent%20Messages%20Mehrabian%2C%20A",
+      "type": "book",
+      "author": "Mehrabian, A",
+      "isActive": true,
+      "order": 54
+    },
+    {
+      "id": "65e15c3f-f97c-467a-8fee-a43dab297e58",
+      "skillId": "05c4088c-fedf-429e-a6c1-ba83924d7f02",
+      "title": "Hit Refresh",
+      "description": "Published 2017",
+      "url": "https://www.amazon.com/s?k=Hit%20Refresh%20Nadella%2C%20S",
+      "type": "book",
+      "author": "Nadella, S",
+      "isActive": true,
+      "order": 55
+    },
+    {
+      "id": "9d4887f2-d453-43a5-9444-8bf8b96aac5b",
+      "skillId": "05c4088c-fedf-429e-a6c1-ba83924d7f02",
+      "title": "Resonate: Present Visual Stories that Transform",
+      "description": null,
+      "url": "https://www.amazon.com/s?k=Resonate%3A%20Present%20Visual%20Stories%20that%20Transform%20Nancy%20Duarte",
+      "type": "book",
+      "author": "Nancy Duarte",
+      "isActive": true,
+      "order": 56
+    },
+    {
+      "id": "13b8a5f5-99de-447f-b7a9-99084dcf199f",
+      "skillId": "05c4088c-fedf-429e-a6c1-ba83924d7f02",
+      "title": "My Life in Full: Work, Family, and Our Future",
+      "description": "Published 2021",
+      "url": "https://www.amazon.com/s?k=My%20Life%20in%20Full%3A%20Work%2C%20Family%2C%20and%20Our%20Future%20Nooyi%2C%20I",
+      "type": "book",
+      "author": "Nooyi, I",
+      "isActive": true,
+      "order": 57
+    },
+    {
+      "id": "dae58a5a-1f5b-4903-9b1b-fe866ca73778",
+      "skillId": "05c4088c-fedf-429e-a6c1-ba83924d7f02",
+      "title": "Hit Refresh",
+      "description": "Published 2017",
+      "url": "https://www.amazon.com/s?k=Hit%20Refresh%20Satya%20Nadella",
+      "type": "book",
+      "author": "Satya Nadella",
+      "isActive": true,
+      "order": 58
+    },
+    {
+      "id": "0b45d8fe-dec6-4268-babb-6a4181d4f380",
+      "skillId": "05c4088c-fedf-429e-a6c1-ba83924d7f02",
+      "title": "The Neuroscience of Trust",
+      "description": "Published 2017",
+      "url": "https://scholar.google.com/scholar?q=The%20Neuroscience%20of%20Trust",
+      "type": "article",
+      "author": "Zak, P. J",
+      "isActive": true,
+      "order": 59
+    },
+    {
+      "id": "a30cecbe-023a-4eef-925c-6c849fed8fff",
+      "skillId": "12685d24-2d9c-45ce-a3f7-65deea17a04b",
+      "title": "Grit",
+      "description": "Published 2016",
+      "url": "https://www.amazon.com/s?k=Grit%20Angela%20Duckworth",
+      "type": "book",
+      "author": "Angela Duckworth",
+      "isActive": true,
+      "order": 60
+    },
+    {
+      "id": "4474dcef-2198-45c7-8f01-ef94907e3a5b",
+      "skillId": "12685d24-2d9c-45ce-a3f7-65deea17a04b",
+      "title": "Be Useful",
+      "description": "Published 2023",
+      "url": "https://www.amazon.com/s?k=Be%20Useful%20Arnold%20Schwarzenegger",
+      "type": "book",
+      "author": "Arnold Schwarzenegger",
+      "isActive": true,
+      "order": 61
+    },
+    {
+      "id": "687913da-b414-4513-b9c9-133aeaf19e7a",
+      "skillId": "12685d24-2d9c-45ce-a3f7-65deea17a04b",
+      "title": "Elon Musk",
+      "description": "Published 2015",
+      "url": "https://www.amazon.com/s?k=Elon%20Musk%20Ashlee%20Vance",
+      "type": "book",
+      "author": "Ashlee Vance",
+      "isActive": true,
+      "order": 62
+    },
+    {
+      "id": "3c27e982-4371-474d-86c4-5f1f0142a4fb",
+      "skillId": "12685d24-2d9c-45ce-a3f7-65deea17a04b",
+      "title": "Drive: The Surprising Truth About What",
+      "description": null,
+      "url": "https://www.amazon.com/s?k=Drive%3A%20The%20Surprising%20Truth%20About%20What%20Daniel%20Pink",
+      "type": "book",
+      "author": "Daniel Pink",
+      "isActive": true,
+      "order": 63
+    },
+    {
+      "id": "aa2deed6-1fcb-4a1e-a9ae-1fafa65780d8",
+      "skillId": "12685d24-2d9c-45ce-a3f7-65deea17a04b",
+      "title": "Self-Determination Theory",
+      "description": "Published 1985",
+      "url": "https://www.amazon.com/s?k=Self-Determination%20Theory%20Deci%2C%20E.%20L.%2C%20%26%20Ryan%2C%20R.%20M",
+      "type": "book",
+      "author": "Deci, E. L., & Ryan, R. M",
+      "isActive": true,
+      "order": 64
+    },
+    {
+      "id": "8b4f6871-23f2-4451-afde-db7e3757604a",
+      "skillId": "12685d24-2d9c-45ce-a3f7-65deea17a04b",
+      "title": "Grit: The Power of Passion and Perseverance",
+      "description": "Published 2016",
+      "url": "https://www.amazon.com/s?k=Grit%3A%20The%20Power%20of%20Passion%20and%20Perseverance%20Duckworth%2C%20A",
+      "type": "book",
+      "author": "Duckworth, A",
+      "isActive": true,
+      "order": 65
+    },
+    {
+      "id": "edc6c394-8008-4032-833e-793859d30c80",
+      "skillId": "12685d24-2d9c-45ce-a3f7-65deea17a04b",
+      "title": "Mindset: The New Psychology of Success",
+      "description": "Published 2006",
+      "url": "https://www.amazon.com/s?k=Mindset%3A%20The%20New%20Psychology%20of%20Success%20Dweck%2C%20C",
+      "type": "book",
+      "author": "Dweck, C",
+      "isActive": true,
+      "order": 66
+    },
+    {
+      "id": "8d62ad92-305f-489b-8a53-b62e1dbd177e",
+      "skillId": "12685d24-2d9c-45ce-a3f7-65deea17a04b",
+      "title": "Be Useful: Seven Tools for Life",
+      "description": "Published 2023",
+      "url": "https://www.amazon.com/s?k=Be%20Useful%3A%20Seven%20Tools%20for%20Life%20Schwarzenegger%2C%20A",
+      "type": "book",
+      "author": "Schwarzenegger, A",
+      "isActive": true,
+      "order": 67
+    },
+    {
+      "id": "9349f245-0bef-4101-8d72-629e7196ab60",
+      "skillId": "12685d24-2d9c-45ce-a3f7-65deea17a04b",
+      "title": "Dopamine and reward: the anhedonia hypothesis 30 years on",
+      "description": "Published 2004",
+      "url": "https://scholar.google.com/scholar?q=Dopamine%20and%20reward%3A%20the%20anhedonia%20hypothesis%2030%20years%20on",
+      "type": "article",
+      "author": "Wise, R. A",
+      "isActive": true,
+      "order": 68
+    },
+    {
+      "id": "ae8b6288-7d3f-4325-ab65-4bf822924219",
+      "skillId": "a986d56c-aadb-4b39-ad56-add669a6f83b",
+      "title": "Give and Take",
+      "description": "Published 2013",
+      "url": "https://www.amazon.com/s?k=Give%20and%20Take%20Adam%20Grant",
+      "type": "book",
+      "author": "Adam Grant",
+      "isActive": true,
+      "order": 69
+    },
+    {
+      "id": "cdfd8d91-86d0-4dca-822e-91887d96358d",
+      "skillId": "a986d56c-aadb-4b39-ad56-add669a6f83b",
+      "title": "Authentic Leadership",
+      "description": "Published 2003",
+      "url": "https://www.amazon.com/s?k=Authentic%20Leadership%20Bill%20George",
+      "type": "book",
+      "author": "Bill George",
+      "isActive": true,
+      "order": 70
+    },
+    {
+      "id": "197038c2-3bbd-46d7-8bc5-3f0eb28f222a",
+      "skillId": "a986d56c-aadb-4b39-ad56-add669a6f83b",
+      "title": "Dare to Lead",
+      "description": "Published 2018",
+      "url": "https://www.amazon.com/s?k=Dare%20to%20Lead%20Bren%C3%A9%20Brown",
+      "type": "book",
+      "author": "Brené Brown",
+      "isActive": true,
+      "order": 71
+    },
+    {
+      "id": "2b0a178b-9072-422f-8662-ff9f9ee512a4",
+      "skillId": "a986d56c-aadb-4b39-ad56-add669a6f83b",
+      "title": "Onward",
+      "description": "Published 2011",
+      "url": "https://www.amazon.com/s?k=Onward%20Howard%20Schultz",
+      "type": "book",
+      "author": "Howard Schultz",
+      "isActive": true,
+      "order": 72
+    },
+    {
+      "id": "3c6fc64b-f8af-4c16-9270-665d2471c74f",
+      "skillId": "22ae384b-c635-4fcb-957f-ec778f4207cd",
+      "title": "How do you feel – now? The anterior insula and human awareness",
+      "description": "Published 2009",
+      "url": "https://scholar.google.com/scholar?q=How%20do%20you%20feel%20%E2%80%93%20now%3F%20The%20anterior%20insula%20and%20human%20awareness",
+      "type": "article",
+      "author": "Craig, A. D",
+      "isActive": true,
+      "order": 73
+    },
+    {
+      "id": "4984f15b-7fa9-4049-976c-e6c9bc5dd018",
+      "skillId": "22ae384b-c635-4fcb-957f-ec778f4207cd",
+      "title": "Emotional Intelligence",
+      "description": "Published 1995",
+      "url": "https://www.amazon.com/s?k=Emotional%20Intelligence%20Daniel%20Goleman",
+      "type": "book",
+      "author": "Daniel Goleman",
+      "isActive": true,
+      "order": 74
+    },
+    {
+      "id": "b94d63d3-fb08-4e27-9d4e-78aec27b6dc5",
+      "skillId": "22ae384b-c635-4fcb-957f-ec778f4207cd",
+      "title": "Mindsight",
+      "description": "Published 2010",
+      "url": "https://www.amazon.com/s?k=Mindsight%20Daniel%20J.%20Siegel",
+      "type": "book",
+      "author": "Daniel J. Siegel",
+      "isActive": true,
+      "order": 75
+    },
+    {
+      "id": "85331413-4905-4722-b9ee-a60e5f498800",
+      "skillId": "22ae384b-c635-4fcb-957f-ec778f4207cd",
+      "title": "Insight: Why Were Not as Self-Aware as We Think, and How Seeing Ourselves Clearly Helps Us Succeed at Work and in Life",
+      "description": "Published 2017",
+      "url": "https://www.amazon.com/s?k=Insight%3A%20Why%20We%C2%92re%20Not%20as%20Self-Aware%20as%20We%20Think%2C%20and%20How%20Seeing%20Ourselves%20Clearly%20Helps%20Us%20Succeed%20at%20Work%20and%20in%20Life%20Eurich%2C%20T",
+      "type": "book",
+      "author": "Eurich, T",
+      "isActive": true,
+      "order": 76
+    },
+    {
+      "id": "ce649ee8-9206-449d-859b-9632be536734",
+      "skillId": "22ae384b-c635-4fcb-957f-ec778f4207cd",
+      "title": "Emotional Intelligence: Why It Can Matter More Than IQ",
+      "description": "Published 1995",
+      "url": "https://www.amazon.com/s?k=Emotional%20Intelligence%3A%20Why%20It%20Can%20Matter%20More%20Than%20IQ%20Goleman%2C%20D",
+      "type": "book",
+      "author": "Goleman, D",
+      "isActive": true,
+      "order": 77
+    },
+    {
+      "id": "0e8c45b2-ec04-4526-bd42-6cc27767fddf",
+      "skillId": "22ae384b-c635-4fcb-957f-ec778f4207cd",
+      "title": "Learning by Thinking: How Reflection Aids Performance",
+      "description": "Published 2014",
+      "url": "https://scholar.google.com/scholar?q=Learning%20by%20Thinking%3A%20How%20Reflection%20Aids%20Performance",
+      "type": "article",
+      "author": "Harvard Business School Working Knowledge",
+      "isActive": true,
+      "order": 78
+    },
+    {
+      "id": "039a3177-1c62-4708-a9ff-5a60d4233184",
+      "skillId": "22ae384b-c635-4fcb-957f-ec778f4207cd",
+      "title": "Self-Aware Leaders Deliver Stronger Financial Performance",
+      "description": "Published 2018",
+      "url": "https://scholar.google.com/scholar?q=Self-Aware%20Leaders%20Deliver%20Stronger%20Financial%20Performance",
+      "type": "article",
+      "author": "Korn Ferry Institute",
+      "isActive": true,
+      "order": 79
+    },
+    {
+      "id": "02c10313-58e4-4d5d-9f81-d4778ab74e70",
+      "skillId": "22ae384b-c635-4fcb-957f-ec778f4207cd",
+      "title": "Social: Why Our Brains Are Wired to Connect",
+      "description": "Published 2013",
+      "url": "https://www.amazon.com/s?k=Social%3A%20Why%20Our%20Brains%20Are%20Wired%20to%20Connect%20Lieberman%2C%20M.%20D",
+      "type": "book",
+      "author": "Lieberman, M. D",
+      "isActive": true,
+      "order": 80
+    },
+    {
+      "id": "faf79092-df74-4be5-84e1-b12a75f21cbd",
+      "skillId": "22ae384b-c635-4fcb-957f-ec778f4207cd",
+      "title": "The Wisdom of Sundays",
+      "description": "Published 2017",
+      "url": "https://www.amazon.com/s?k=The%20Wisdom%20of%20Sundays%20Oprah%20Winfrey",
+      "type": "book",
+      "author": "Oprah Winfrey",
+      "isActive": true,
+      "order": 81
+    },
+    {
+      "id": "d8684620-90fb-4fdb-aaeb-73af5f490585",
+      "skillId": "22ae384b-c635-4fcb-957f-ec778f4207cd",
+      "title": "Insight",
+      "description": "Published 2017",
+      "url": "https://www.amazon.com/s?k=Insight%20Tasha%20Eurich",
+      "type": "book",
+      "author": "Tasha Eurich",
+      "isActive": true,
+      "order": 82
+    },
+    {
+      "id": "8afe7420-b5c7-4299-bf6b-4e619780d52c",
+      "skillId": "fd3fbc3e-3b99-41ff-9a81-0f40535fb722",
+      "title": "Peak: Secrets from the New Science of",
+      "description": null,
+      "url": "https://www.amazon.com/s?k=Peak%3A%20Secrets%20from%20the%20New%20Science%20of%20Anders%20Ericsson",
+      "type": "book",
+      "author": "Anders Ericsson",
+      "isActive": true,
+      "order": 83
+    },
+    {
+      "id": "15e5f4e0-2be9-40fd-92b2-5fbed679930c",
+      "skillId": "fd3fbc3e-3b99-41ff-9a81-0f40535fb722",
+      "title": "Focus: The Hidden Driver of Excellence",
+      "description": null,
+      "url": "https://www.amazon.com/s?k=Focus%3A%20The%20Hidden%20Driver%20of%20Excellence%20Daniel%20Goleman",
+      "type": "book",
+      "author": "Daniel Goleman",
+      "isActive": true,
+      "order": 84
+    },
+    {
+      "id": "b928af06-0c70-4acf-81d4-444b6cb6fca6",
+      "skillId": "fd3fbc3e-3b99-41ff-9a81-0f40535fb722",
+      "title": "Reflections on emotional maturity and composure",
+      "description": "Year: various interviews",
+      "url": "https://www.youtube.com/results?search_query=Reflections%20on%20emotional%20maturity%20and%20composure%20Federer%2C%20R",
+      "type": "video",
+      "author": "Federer, R",
+      "isActive": true,
+      "order": 85
+    },
+    {
+      "id": "85d0a2e1-aa98-449e-aa32-a0278ae0610a",
+      "skillId": "fd3fbc3e-3b99-41ff-9a81-0f40535fb722",
+      "title": "Emotional Intelligence",
+      "description": "Published 1995",
+      "url": "https://www.amazon.com/s?k=Emotional%20Intelligence%20Goleman%2C%20D",
+      "type": "book",
+      "author": "Goleman, D",
+      "isActive": true,
+      "order": 86
+    },
+    {
+      "id": "3a925844-6f78-41e1-a134-d6e766183720",
+      "skillId": "fd3fbc3e-3b99-41ff-9a81-0f40535fb722",
+      "title": "The Power of Full Engagement",
+      "description": null,
+      "url": "https://www.amazon.com/s?k=The%20Power%20of%20Full%20Engagement%20Jim%20Loehr%20%26%20Tony%20Schwartz",
+      "type": "book",
+      "author": "Jim Loehr & Tony Schwartz",
+      "isActive": true,
+      "order": 87
+    },
+    {
+      "id": "1c35b1cb-b9bf-4baf-925f-165f6becc4b5",
+      "skillId": "fd3fbc3e-3b99-41ff-9a81-0f40535fb722",
+      "title": "The Emotional Brain",
+      "description": "Published 1996",
+      "url": "https://www.amazon.com/s?k=The%20Emotional%20Brain%20LeDoux%2C%20J",
+      "type": "book",
+      "author": "LeDoux, J",
+      "isActive": true,
+      "order": 88
+    },
+    {
+      "id": "9e3e9871-9d8e-419e-aae9-250f17aff3c6",
+      "skillId": "fd3fbc3e-3b99-41ff-9a81-0f40535fb722",
+      "title": "The Power of Full Engagement",
+      "description": "Published 2001",
+      "url": "https://www.amazon.com/s?k=The%20Power%20of%20Full%20Engagement%20Loehr%2C%20J.%2C%20%26%20Schwartz%2C%20T",
+      "type": "book",
+      "author": "Loehr, J., & Schwartz, T",
+      "isActive": true,
+      "order": 89
+    },
+    {
+      "id": "553b0ad3-447e-4758-821b-ebd5fe1b390a",
+      "skillId": "fd3fbc3e-3b99-41ff-9a81-0f40535fb722",
+      "title": "Heart Rate Variability: New perspectives on physiological mechanisms, assessment of self-regulatory capacity, and health risk",
+      "description": "Published 2015",
+      "url": "https://scholar.google.com/scholar?q=Heart%20Rate%20Variability%3A%20New%20perspectives%20on%20physiological%20mechanisms%2C%20assessment%20of%20self-regulatory%20capacity%2C%20and%20health%20risk",
+      "type": "article",
+      "author": "McCraty, R., & Shaffer, F",
+      "isActive": true,
+      "order": 90
+    },
+    {
+      "id": "7a8b096f-e384-473a-9e7c-eafe5457923f",
+      "skillId": "fd3fbc3e-3b99-41ff-9a81-0f40535fb722",
+      "title": "The Master: The Brilliant Career of Roger",
+      "description": null,
+      "url": "https://www.amazon.com/s?k=The%20Master%3A%20The%20Brilliant%20Career%20of%20Roger%20Roger%20Federer",
+      "type": "book",
+      "author": "Roger Federer",
+      "isActive": true,
+      "order": 91
+    },
+    {
+      "id": "a54e9721-5838-43ee-891c-535d51d0b962",
+      "skillId": "fd3fbc3e-3b99-41ff-9a81-0f40535fb722",
+      "title": "On the Line",
+      "description": "2009, autobiography",
+      "url": "https://www.amazon.com/s?k=On%20the%20Line%20Serena%20Williams",
+      "type": "book",
+      "author": "Serena Williams",
+      "isActive": true,
+      "order": 92
+    },
+    {
+      "id": "c9c46ab2-3773-41e5-9cc6-e65ab0b638d9",
+      "skillId": "fd3fbc3e-3b99-41ff-9a81-0f40535fb722",
+      "title": "The relation of strength of stimulus to rapidity of habit-formation",
+      "description": "Published 1908",
+      "url": "https://scholar.google.com/scholar?q=The%20relation%20of%20strength%20of%20stimulus%20to%20rapidity%20of%20habit-formation",
+      "type": "article",
+      "author": "Yerkes, R. M., & Dodson, J. D",
+      "isActive": true,
+      "order": 93
+    },
+    {
+      "id": "14c90ae0-90b4-48e1-b700-f01e8c62f845",
+      "skillId": "c7e92561-4ea2-4321-afa9-e194a018cd80",
+      "title": "Sleep protocols",
+      "description": "podcast transcripts & toolkits",
+      "url": "https://www.youtube.com/results?search_query=Sleep%20protocols%20Andrew%20Huberman",
+      "type": "video",
+      "author": "Andrew Huberman",
+      "isActive": true,
+      "order": 94
+    },
+    {
+      "id": "2110e4ff-266b-4e11-addb-9ede7161c8cb",
+      "skillId": "c7e92561-4ea2-4321-afa9-e194a018cd80",
+      "title": "The Sleep Prescription",
+      "description": null,
+      "url": "https://www.amazon.com/s?k=The%20Sleep%20Prescription%20Aric%20Prather",
+      "type": "book",
+      "author": "Aric Prather",
+      "isActive": true,
+      "order": 95
+    },
+    {
+      "id": "d8df13be-daf8-4fdc-8ba4-1486fc42930c",
+      "skillId": "c7e92561-4ea2-4321-afa9-e194a018cd80",
+      "title": "Acute exercise, mood, and cognition",
+      "description": "Published 2017",
+      "url": "https://scholar.google.com/scholar?q=Acute%20exercise%2C%20mood%2C%20and%20cognition",
+      "type": "article",
+      "author": "Basso, J. C., & Suzuki, W. A",
+      "isActive": true,
+      "order": 96
+    },
+    {
+      "id": "52b961b1-0b96-410d-9a25-ce1fbcfdd6b5",
+      "skillId": "c7e92561-4ea2-4321-afa9-e194a018cd80",
+      "title": "Sleep and circadian rhythms",
+      "description": "Published 2007",
+      "url": "https://scholar.google.com/scholar?q=Sleep%20and%20circadian%20rhythms",
+      "type": "article",
+      "author": "Czeisler, C. A., & Gooley, J. J",
+      "isActive": true,
+      "order": 97
+    },
+    {
+      "id": "12eb4467-e009-4392-a3f8-c8099fb64242",
+      "skillId": "c7e92561-4ea2-4321-afa9-e194a018cd80",
+      "title": "Research on sound/light environments and sleep quality",
+      "description": null,
+      "url": "https://www.amazon.com/s?k=Research%20on%20sound%2Flight%20environments%20and%20sleep%20quality%20Daniel%20Gartenberg",
+      "type": "book",
+      "author": "Daniel Gartenberg",
+      "isActive": true,
+      "order": 98
+    },
+    {
+      "id": "e70e0499-9e03-426a-bbc4-bce3bce4f0c0",
+      "skillId": "c7e92561-4ea2-4321-afa9-e194a018cd80",
+      "title": "Sleep and Performance",
+      "description": "Available at: [healthysleep.med.harvard. edu]",
+      "url": "https://scholar.google.com/scholar?q=Sleep%20and%20Performance",
+      "type": "article",
+      "author": "Harvard Medical School, Division of Sleep Medicine",
+      "isActive": true,
+      "order": 99
+    },
+    {
+      "id": "a1b91b27-240f-485e-aba4-a278e3efe71b",
+      "skillId": "c7e92561-4ea2-4321-afa9-e194a018cd80",
+      "title": "Huberman Lab Podcast: Episodes on sleep, light exposure, and circadian rhythms",
+      "description": "Published 2022",
+      "url": "https://www.youtube.com/results?search_query=Huberman%20Lab%20Podcast%3A%20Episodes%20on%20sleep%2C%20light%20exposure%2C%20and%20circadian%20rhythms%20Huberman%2C%20A",
+      "type": "video",
+      "author": "Huberman, A",
+      "isActive": true,
+      "order": 100
+    },
+    {
+      "id": "fab637a9-a95f-4001-944c-e6b7e2857c72",
+      "skillId": "c7e92561-4ea2-4321-afa9-e194a018cd80",
+      "title": "Why We Sleep",
+      "description": null,
+      "url": "https://www.amazon.com/s?k=Why%20We%20Sleep%20Matthew%20Walker",
+      "type": "book",
+      "author": "Matthew Walker",
+      "isActive": true,
+      "order": 101
+    },
+    {
+      "id": "e093885c-2c71-4ae2-8bdf-e2c78de0df06",
+      "skillId": "c7e92561-4ea2-4321-afa9-e194a018cd80",
+      "title": "Chronic insomnia",
+      "description": "Published 2012",
+      "url": "https://scholar.google.com/scholar?q=Chronic%20insomnia",
+      "type": "article",
+      "author": "Morin, C. M., & Benca, R",
+      "isActive": true,
+      "order": 102
+    },
+    {
+      "id": "917cbad0-069d-4df1-9f4b-c4185b49794b",
+      "skillId": "c7e92561-4ea2-4321-afa9-e194a018cd80",
+      "title": "Napping and Human Performance",
+      "description": "NASA Ames Research Center.",
+      "url": "https://scholar.google.com/scholar?q=Napping%20and%20Human%20Performance",
+      "type": "article",
+      "author": "NASA Fatigue Countermeasures Program",
+      "isActive": true,
+      "order": 103
+    },
+    {
+      "id": "c9107a36-ec48-4c38-a8cb-54b848fb75e3",
+      "skillId": "c7e92561-4ea2-4321-afa9-e194a018cd80",
+      "title": "Cognitive Behavioral Treatment of Insomnia",
+      "description": "Published 2005",
+      "url": "https://www.amazon.com/s?k=Cognitive%20Behavioral%20Treatment%20of%20Insomnia%20Perlis%2C%20M.%20L.%2C%20Jungquist%2C%20C.%2C%20Smith%2C%20M.%20T.%2C%20%26%20Posner%2C%20D",
+      "type": "book",
+      "author": "Perlis, M. L., Jungquist, C., Smith, M. T., & Posner, D",
+      "isActive": true,
+      "order": 104
+    },
+    {
+      "id": "068180c7-c7a4-41eb-9c27-f17a672a4024",
+      "skillId": "c7e92561-4ea2-4321-afa9-e194a018cd80",
+      "title": "Why We Sleep",
+      "description": "Published 2017",
+      "url": "https://www.amazon.com/s?k=Why%20We%20Sleep%20Walker%2C%20M",
+      "type": "book",
+      "author": "Walker, M",
+      "isActive": true,
+      "order": 105
+    },
+    {
+      "id": "a7091a62-9e85-4f2a-af97-8253966b3162",
+      "skillId": "c7e92561-4ea2-4321-afa9-e194a018cd80",
+      "title": "Why We Sleep: Unlocking the Power of Sleep and Dreams",
+      "description": "Published 2017",
+      "url": "https://www.amazon.com/s?k=Why%20We%20Sleep%3A%20Unlocking%20the%20Power%20of%20Sleep%20and%20Dreams%20Walker%2C%20M",
+      "type": "book",
+      "author": "Walker, M",
+      "isActive": true,
+      "order": 106
+    },
+    {
+      "id": "3af66406-82d8-44f9-9324-5c2c5da5b5bf",
+      "skillId": "c7e92561-4ea2-4321-afa9-e194a018cd80",
+      "title": "The human emotional brain without sleep – a prefrontal amygdala disconnect",
+      "description": "Published 2007",
+      "url": "https://scholar.google.com/scholar?q=The%20human%20emotional%20brain%20without%20sleep%20%E2%80%93%20a%20prefrontal%20amygdala%20disconnect",
+      "type": "article",
+      "author": "Yoo, S., Gujar, N., Hu, P., Jolesz, F. A., & Walker, M. P",
+      "isActive": true,
+      "order": 107
+    },
+    {
+      "id": "6e96ae48-53a4-4bbb-acb9-33c82eb70e30",
+      "skillId": "c7e92561-4ea2-4321-afa9-e194a018cd80",
+      "title": "The human emotional brain without sleep",
+      "description": "Published 2007",
+      "url": "https://scholar.google.com/scholar?q=The%20human%20emotional%20brain%20without%20sleep",
+      "type": "article",
+      "author": "Yoo, S.S., Gujar, N., Hu, P., Jolesz, F. A., & Walker, M. P",
+      "isActive": true,
+      "order": 108
+    },
+    {
+      "id": "583d08df-2ff9-4b6f-9e8c-727644e4872f",
+      "skillId": "c7e92561-4ea2-4321-afa9-e194a018cd80",
+      "title": "Overnight therapy? The role of sleep in emotional brain processing",
+      "description": "Published 2009",
+      "url": "https://scholar.google.com/scholar?q=Overnight%20therapy%3F%20The%20role%20of%20sleep%20in%20emotional%20brain%20processing",
+      "type": "article",
+      "author": "van der Helm, E., & Walker, M. P",
+      "isActive": true,
+      "order": 109
+    },
+    {
+      "id": "7ae3e16c-a71d-447c-98cb-902c4c761142",
+      "skillId": "72de4e33-c3ea-4e37-8fae-e8db12d7c34f",
+      "title": "The Ripple Effect: Emotional Contagion and Its Influence on Group Behavior",
+      "description": "Published 2002",
+      "url": "https://scholar.google.com/scholar?q=The%20Ripple%20Effect%3A%20Emotional%20Contagion%20and%20Its%20Influence%20on%20Group%20Behavior",
+      "type": "article",
+      "author": "Barsade, S. G",
+      "isActive": true,
+      "order": 110
+    },
+    {
+      "id": "3c44ceac-839c-45c4-95f0-df53275bf833",
+      "skillId": "72de4e33-c3ea-4e37-8fae-e8db12d7c34f",
+      "title": "Social Intelligence",
+      "description": "Published 2006",
+      "url": "https://www.amazon.com/s?k=Social%20Intelligence%20Daniel%20Goleman",
+      "type": "book",
+      "author": "Daniel Goleman",
+      "isActive": true,
+      "order": 111
+    },
+    {
+      "id": "d0f0be9a-8502-452b-a8c9-65c2e1db6bfc",
+      "skillId": "72de4e33-c3ea-4e37-8fae-e8db12d7c34f",
+      "title": "The functional architecture of human empathy",
+      "description": "Published 2004",
+      "url": "https://scholar.google.com/scholar?q=The%20functional%20architecture%20of%20human%20empathy",
+      "type": "article",
+      "author": "Decety, J., & Jackson, P. L",
+      "isActive": true,
+      "order": 112
+    },
+    {
+      "id": "af350f4d-fbec-4841-8599-1655b852efd0",
+      "skillId": "72de4e33-c3ea-4e37-8fae-e8db12d7c34f",
+      "title": "Working with Emotional Intelligence",
+      "description": "Published 1998",
+      "url": "https://www.amazon.com/s?k=Working%20with%20Emotional%20Intelligence%20Goleman%2C%20D",
+      "type": "book",
+      "author": "Goleman, D",
+      "isActive": true,
+      "order": 113
+    },
+    {
+      "id": "aa1f59a5-c4dc-4b1a-aea0-9c7ca20502bc",
+      "skillId": "72de4e33-c3ea-4e37-8fae-e8db12d7c34f",
+      "title": "Hit Refresh",
+      "description": "Published 2017",
+      "url": "https://www.amazon.com/s?k=Hit%20Refresh%20Nadella%2C%20S",
+      "type": "book",
+      "author": "Nadella, S",
+      "isActive": true,
+      "order": 114
+    },
+    {
+      "id": "fc9484ce-2dd1-4609-9ede-6ad4ee6856e7",
+      "skillId": "72de4e33-c3ea-4e37-8fae-e8db12d7c34f",
+      "title": "Lean In: Women, Work, and the Will to Lead",
+      "description": "Published 2013",
+      "url": "https://www.amazon.com/s?k=Lean%20In%3A%20Women%2C%20Work%2C%20and%20the%20Will%20to%20Lead%20Sandberg%2C%20S",
+      "type": "book",
+      "author": "Sandberg, S",
+      "isActive": true,
+      "order": 115
+    },
+    {
+      "id": "acdf7145-5ba1-408a-a239-760ca9d89513",
+      "skillId": "72de4e33-c3ea-4e37-8fae-e8db12d7c34f",
+      "title": "Hit Refresh",
+      "description": "Published 2017",
+      "url": "https://www.amazon.com/s?k=Hit%20Refresh%20Satya%20Nadella",
+      "type": "book",
+      "author": "Satya Nadella",
+      "isActive": true,
+      "order": 116
+    },
+    {
+      "id": "7ce5bcd3-7dcd-44a3-9a87-41752e3e1b4d",
+      "skillId": "72de4e33-c3ea-4e37-8fae-e8db12d7c34f",
+      "title": "Lean In",
+      "description": "Published 2013",
+      "url": "https://www.amazon.com/s?k=Lean%20In%20Sheryl%20Sandberg",
+      "type": "book",
+      "author": "Sheryl Sandberg",
+      "isActive": true,
+      "order": 117
+    },
+    {
+      "id": "687cb955-517a-457b-af3a-8a1f9433a3ba",
+      "skillId": "72de4e33-c3ea-4e37-8fae-e8db12d7c34f",
+      "title": "Cues: Master the Secret Language of",
+      "description": null,
+      "url": "https://www.amazon.com/s?k=Cues%3A%20Master%20the%20Secret%20Language%20of%20Vanessa%20Van%20Edwards",
+      "type": "book",
+      "author": "Vanessa Van Edwards",
+      "isActive": true,
+      "order": 118
+    },
+    {
+      "id": "11e6ab58-1200-4150-bf28-e6db0ffdcb0e",
+      "skillId": "2acea74e-ffe2-49e6-b4dc-7118d21e13a0",
+      "title": "The Fearless Organization",
+      "description": "Published 2018",
+      "url": "https://www.amazon.com/s?k=The%20Fearless%20Organization%20Amy%20Edmondson",
+      "type": "book",
+      "author": "Amy Edmondson",
+      "isActive": true,
+      "order": 119
+    },
+    {
+      "id": "6aa35cb7-6c8c-46f4-b3f0-02afbdbc6b27",
+      "skillId": "2acea74e-ffe2-49e6-b4dc-7118d21e13a0",
+      "title": "Berkshire Hathaway Shareholder Letters",
+      "description": "Berkshire Hathaway Inc.; Year: Annual",
+      "url": "https://scholar.google.com/scholar?q=Berkshire%20Hathaway%20Shareholder%20Letters",
+      "type": "article",
+      "author": "Buffett, W",
+      "isActive": true,
+      "order": 120
+    },
+    {
+      "id": "92eacc47-3018-46ca-a447-94e6f7e23210",
+      "skillId": "2acea74e-ffe2-49e6-b4dc-7118d21e13a0",
+      "title": "The Thin Book of Trust",
+      "description": "Published 2009",
+      "url": "https://www.amazon.com/s?k=The%20Thin%20Book%20of%20Trust%20Charles%20Feltman",
+      "type": "book",
+      "author": "Charles Feltman",
+      "isActive": true,
+      "order": 121
+    },
+    {
+      "id": "84614f02-13dc-4b7b-9149-e1671aad96e4",
+      "skillId": "2acea74e-ffe2-49e6-b4dc-7118d21e13a0",
+      "title": "The Speed of Trust: The One Thing That Changes Everything",
+      "description": "Published 2006",
+      "url": "https://www.amazon.com/s?k=The%20Speed%20of%20Trust%3A%20The%20One%20Thing%20That%20Changes%20Everything%20Covey%2C%20S.%20M.%20R",
+      "type": "book",
+      "author": "Covey, S. M. R",
+      "isActive": true,
+      "order": 122
+    },
+    {
+      "id": "6f2db694-3417-4d0f-99bb-6ff2113a2e79",
+      "skillId": "2acea74e-ffe2-49e6-b4dc-7118d21e13a0",
+      "title": "The Culture Code: The Secrets of Highly Successful Groups",
+      "description": "Published 2018",
+      "url": "https://www.amazon.com/s?k=The%20Culture%20Code%3A%20The%20Secrets%20of%20Highly%20Successful%20Groups%20Coyle%2C%20D",
+      "type": "book",
+      "author": "Coyle, D",
+      "isActive": true,
+      "order": 123
+    },
+    {
+      "id": "0ac03002-e48c-4d5c-89ff-9f2d869465eb",
+      "skillId": "2acea74e-ffe2-49e6-b4dc-7118d21e13a0",
+      "title": "The Culture Code",
+      "description": "Published 2018",
+      "url": "https://www.amazon.com/s?k=The%20Culture%20Code%20Daniel%20Coyle",
+      "type": "book",
+      "author": "Daniel Coyle",
+      "isActive": true,
+      "order": 124
+    },
+    {
+      "id": "360c66b2-75cd-4641-9522-22189cf148f2",
+      "skillId": "2acea74e-ffe2-49e6-b4dc-7118d21e13a0",
+      "title": "The Fearless Organization: Creating Psychological Safety in the Workplace for Learning, Innovation, and Growth",
+      "description": "Published 2018",
+      "url": "https://www.amazon.com/s?k=The%20Fearless%20Organization%3A%20Creating%20Psychological%20Safety%20in%20the%20Workplace%20for%20Learning%2C%20Innovation%2C%20and%20Growth%20Edmondson%2C%20A",
+      "type": "book",
+      "author": "Edmondson, A",
+      "isActive": true,
+      "order": 125
+    },
+    {
+      "id": "e92908d4-1a6e-4881-841f-27b08a7eaa46",
+      "skillId": "2acea74e-ffe2-49e6-b4dc-7118d21e13a0",
+      "title": "Guide: Understand Team Effectiveness (Project Aristotle)",
+      "description": "Published 2015",
+      "url": "https://scholar.google.com/scholar?q=Guide%3A%20Understand%20Team%20Effectiveness%20(Project%20Aristotle)",
+      "type": "article",
+      "author": "Google Re:Work",
+      "isActive": true,
+      "order": 126
+    },
+    {
+      "id": "5aae7474-f2e7-4ce6-9efe-b149d50cb599",
+      "skillId": "2acea74e-ffe2-49e6-b4dc-7118d21e13a0",
+      "title": "Trust Factor",
+      "description": "Published 2017",
+      "url": "https://www.amazon.com/s?k=Trust%20Factor%20Paul%20Zak",
+      "type": "book",
+      "author": "Paul Zak",
+      "isActive": true,
+      "order": 127
+    },
+    {
+      "id": "1bb139c1-a41e-4cbe-b4fc-24e14f6ccb5b",
+      "skillId": "2acea74e-ffe2-49e6-b4dc-7118d21e13a0",
+      "title": "Net Positive: How Courageous Companies Thrive by Giving More Than They Take",
+      "description": "Published 2021",
+      "url": "https://www.amazon.com/s?k=Net%20Positive%3A%20How%20Courageous%20Companies%20Thrive%20by%20Giving%20More%20Than%20They%20Take%20Polman%2C%20P.%20%26%20Winston%2C%20A",
+      "type": "book",
+      "author": "Polman, P. & Winston, A",
+      "isActive": true,
+      "order": 128
+    },
+    {
+      "id": "bfe1ed58-06d3-451d-a2e6-2b33a530bc99",
+      "skillId": "2acea74e-ffe2-49e6-b4dc-7118d21e13a0",
+      "title": "Leaders Eat Last",
+      "description": "Published 2014",
+      "url": "https://www.amazon.com/s?k=Leaders%20Eat%20Last%20Simon%20Sinek",
+      "type": "book",
+      "author": "Simon Sinek",
+      "isActive": true,
+      "order": 129
+    },
+    {
+      "id": "4ff380e6-d8d7-4c05-bad1-46a6594bcabd",
+      "skillId": "2acea74e-ffe2-49e6-b4dc-7118d21e13a0",
+      "title": "Leaders Eat Last: Why Some Teams Pull Together and Others Dont",
+      "description": "Published 2014",
+      "url": "https://www.amazon.com/s?k=Leaders%20Eat%20Last%3A%20Why%20Some%20Teams%20Pull%20Together%20and%20Others%20Don%C2%92t%20Sinek%2C%20S",
+      "type": "book",
+      "author": "Sinek, S",
+      "isActive": true,
+      "order": 130
+    },
+    {
+      "id": "cca9e43d-5757-4ab8-b070-d452d6673637",
+      "skillId": "2acea74e-ffe2-49e6-b4dc-7118d21e13a0",
+      "title": "The Speed of Trust",
+      "description": "Published 2006",
+      "url": "https://www.amazon.com/s?k=The%20Speed%20of%20Trust%20Stephen%20M.%20R.%20Covey",
+      "type": "book",
+      "author": "Stephen M. R. Covey",
+      "isActive": true,
+      "order": 131
+    }
+  ],
+  "achievements": [
+    {
+      "id": "1043a55f-d67d-4f6c-aa0f-bd5d95b112b0",
+      "name": "First Steps",
+      "description": "Complete your first micro-practice",
+      "icon": "play",
+      "requirement": "Complete 1 practice",
+      "xpReward": 50,
+      "isActive": true
+    },
+    {
+      "id": "8035d962-53bc-41db-a5c7-0148bec31433",
+      "name": "Getting Started",
+      "description": "Complete 5 micro-practices",
+      "icon": "award",
+      "requirement": "Complete 5 practices",
+      "xpReward": 100,
+      "isActive": true
+    },
+    {
+      "id": "94079a9e-3308-4f30-8306-974c1bad778f",
+      "name": "Practice Pro",
+      "description": "Complete 25 micro-practices",
+      "icon": "target",
+      "requirement": "Complete 25 practices",
+      "xpReward": 250,
+      "isActive": true
+    },
+    {
+      "id": "63fb91b7-7937-4ae6-9bf0-b03a4ae9b904",
+      "name": "Dedicated Learner",
+      "description": "Complete 50 micro-practices",
+      "icon": "trophy",
+      "requirement": "Complete 50 practices",
+      "xpReward": 500,
+      "isActive": true
+    },
+    {
+      "id": "0ef3b0a2-21fe-4e55-a587-3ea48a671714",
+      "name": "EQ Master",
+      "description": "Complete 100 micro-practices",
+      "icon": "crown",
+      "requirement": "Complete 100 practices",
+      "xpReward": 1000,
+      "isActive": true
+    },
+    {
+      "id": "e8342a44-0d73-419b-823f-a1b5cdd6bbbe",
+      "name": "Week Warrior",
+      "description": "Maintain a 7-day practice streak",
+      "icon": "flame",
+      "requirement": "7 day streak",
+      "xpReward": 150,
+      "isActive": true
+    },
+    {
+      "id": "326c9dcb-1301-4a54-b744-19c8ab25c875",
+      "name": "Consistency Champion",
+      "description": "Maintain a 14-day practice streak",
+      "icon": "zap",
+      "requirement": "14 day streak",
+      "xpReward": 300,
+      "isActive": true
+    },
+    {
+      "id": "d5f8c2f0-2944-404e-a7de-10ade1e86254",
+      "name": "Monthly Master",
+      "description": "Maintain a 30-day practice streak",
+      "icon": "star",
+      "requirement": "30 day streak",
+      "xpReward": 600,
+      "isActive": true
+    },
+    {
+      "id": "21bd7fdf-1cf9-4506-8d90-c700ca33893e",
+      "name": "Level Up",
+      "description": "Reach Level 5",
+      "icon": "trending-up",
+      "requirement": "Reach level 5",
+      "xpReward": 100,
+      "isActive": true
+    },
+    {
+      "id": "446100aa-af48-43db-9b75-3e1beabdb6e2",
+      "name": "Rising Star",
+      "description": "Reach Level 10",
+      "icon": "sparkles",
+      "requirement": "Reach level 10",
+      "xpReward": 200,
+      "isActive": true
+    },
+    {
+      "id": "51763eb9-d2b7-49f1-897d-b08833a244f4",
+      "name": "EQ Expert",
+      "description": "Reach Level 25",
+      "icon": "gem",
+      "requirement": "Reach level 25",
+      "xpReward": 500,
+      "isActive": true
+    },
+    {
+      "id": "7cfa8c81-d006-4453-bfc9-8a29aa569e6b",
+      "name": "Skill Explorer",
+      "description": "Select 3 skills to practice",
+      "icon": "compass",
+      "requirement": "Select 3 skills",
+      "xpReward": 75,
+      "isActive": true
+    },
+    {
+      "id": "3f6c59fa-652e-4a01-b182-ca8565203c31",
+      "name": "Well-Rounded",
+      "description": "Select all 6 EQ skills",
+      "icon": "circle",
+      "requirement": "Select 6 skills",
+      "xpReward": 150,
+      "isActive": true
+    }
+  ],
+  "nudges": []
+}
